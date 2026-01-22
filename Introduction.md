@@ -1,3 +1,0 @@
-Welcome to the concordia-waze wiki!
-
-Concordia Waze is a mobile application developed by the “Works on My Machine” team to assist users in navigating Concordia University campuses. The app aims to provide an intuitive and accessible way to locate buildings, rooms and key campus services, supporting both outdoor and indoor navigation. The motivation behind this project is to address the limitations of the already existing solutions by developing a campus-specific navigation tool tailored to the needs of the Concordia community. By centralizing campus-related spatial information in a single mobile platform, the app seeks to improve the overall experience for students, staff and visitors.
