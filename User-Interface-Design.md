@@ -1,5 +1,5 @@
 # Personas
-## Persona 1
+## Multi-Campus Student Navigator
 **Name:** Sofia \
 **User Type:** Student \
 **Background:** \
@@ -26,7 +26,7 @@ Sofia is a second-year undergraduate student who attends classes on both campuse
 * Check shuttle schedules and be informed of the optimal departure time to reach the other campus on time
 * Receive estimated travel time and route options
 
-## Persona 2
+## Color-Blind First-Time Visitor
 **Name:** Jordan \
 **User Type:** Visitor \
 **Background:** \
@@ -50,7 +50,7 @@ Jordan is visiting the campus for the first time to attend a campus event. Jorda
 * View the campus map with clearly labeled buildings
 
 
-## Persona 3
+## Visual-First International Student
 **Name:** Mohamad \
 **User Type:** Student \
 **Background:** \
@@ -77,7 +77,7 @@ Ahmed is a new international student with limited proficiency in English and Fre
 * Receive estimated travel time and route options
 
 
-## Persona 4
+## Motor-Impaired Faculty Member
 **Name:** Marie \
 **User Type:** Faculty \
 **Background:** \
@@ -103,7 +103,7 @@ Marie is a professor at Concordia University who teaches classes across multiple
 * Receive estimated travel time and route options
 
 
-## Persona 5
+## Blind Independent Navigator
 **Name:** James \
 **User Type:** Student \
 **Background:** \
@@ -126,7 +126,7 @@ James is a second-year undergraduate student at Concordia University who is comp
 * Check shuttle schedules through spoken output and receive notifications for the optimal departure time to reach the other campus on time
 * Receive estimated travel time and route options through audio and haptic feedback
 
-## Persona 6
+## Deaf Visual Navigator
 **Name:** Lara \
 **User Type:** Student \
 **Background:** \
@@ -147,7 +147,7 @@ Lara is a first-year student at Concordia University who is completely deaf. She
 * Check shuttle schedules and receive notifications for the optimal departure time to reach the other campus on time
 * Receive estimated travel time and route options displayed visually or via vibration/alert notifications
 
-## Persona 7
+## Dyslexic Administrative Staff Member
 **Name:** Smith \
 **User Type:** Staff \
 **Background:** \
@@ -174,7 +174,7 @@ Smith works in Concordia’s administrative offices and frequently navigates bet
 * Receive estimated travel time and route options
 * Save frequently visited rooms or offices as favorites
 
-## Persona 8
+## Low-Tech Alumni Guest Lecturer
 **Name:** Ashley \
 **User Type:** Visitor \
 **Background:** \
@@ -200,7 +200,7 @@ Ashley is an alumni of Concordia University who has returned to campus as a gues
 * View and follow outdoor and indoor directions to any selected building, room, or point of interest on campus
 * Receive estimated travel time and route options
 
-## Persona 9
+## Wheelchair-Accessible Route Planner
 **Name:** Andrew \
 **User Type:** Student \
 **Background:** \
