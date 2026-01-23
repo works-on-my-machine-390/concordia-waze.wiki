@@ -29,7 +29,7 @@ Sofia is a second-year undergraduate student who attends classes on both campuse
 ## Persona 2
 **Name:** Jordan \
 **User Type:** Visitor \
-**Background:**
+**Background:** \
 Jordan is visiting the campus for the first time to attend a campus event. Jordan has color blindness, which makes it difficult to distinguish certain colors on maps or signage. As a first-time visitor, Jordan is unfamiliar with campus layouts, building locations, room numbering, and navigation between campuses. \
 **Goals:**
 * Navigate the campus independently without confusion 
@@ -81,7 +81,7 @@ Ahmed is a new international student with limited proficiency in English and Fre
 **Name:** Marie \
 **User Type:** Faculty \
 **Background:** \
-Marie is a professor at Concordia University who teaches classes across multiple buildings on campus. She has a motor impairment affecting her hand mobility, which makes precise touch gestures and prolonged phone usage difficult. She is familiar with campus but may need assistance when navigating less frequently used buildings or when rooms change. \ 
+Marie is a professor at Concordia University who teaches classes across multiple buildings on campus. She has a motor impairment affecting her hand mobility, which makes precise touch gestures and prolonged phone usage difficult. She is familiar with campus but may need assistance when navigating less frequently used buildings or when rooms change. \
 **Goals:**
 * Quickly identify the building and location of her next class or meeting
 * Navigate campus with minimal interaction effort. 
@@ -130,96 +130,98 @@ James is a second-year undergraduate student at Concordia University who is comp
 **Name:** Lara \
 **User Type:** Student \
 **Background:** \
-Lara is a first-year student at Concordia University who is completely deaf. She navigates campus (both SGW and Loyola)  independently and relies on visual, text-based information over audio cues. Lara communicates primarily through written text and sign language. She is generally familiar with the campus layout but still relies on the app to locate specific classrooms, especially when information is delivered only through sound, such as spoken directions or audio announcements.
+Lara is a first-year student at Concordia University who is completely deaf. She navigates campus (both SGW and Loyola)  independently and relies on visual, text-based information over audio cues. Lara communicates primarily through written text and sign language. She is generally familiar with the campus layout but still relies on the app to locate specific classrooms, especially when information is delivered only through sound, such as spoken directions or audio announcements. \
 **Goals:**
-Navigate campus safely and independently
-Access navigation instructions without relying on sound
-Receive clear visual notifications and alerts
-Needs/Challenges:
-Cannot rely on audio directions or spoken alerts
-Needs detailed visual directions and clear on-screen prompts
-Devices used:
-Smartphone (Android)
-Tasks performed in the system:
-Sign-up and login
-Enter course codes and section numbers
-View and follow outdoor and indoor directions to the next scheduled class using text-based instructions and visual maps
-View and follow outdoor and indoor directions to any selected building, room, or point of interest on campus using text and visual cues
-Check shuttle schedules and receive notifications for the optimal departure time to reach the other campus on time
-Receive estimated travel time and route options displayed visually or via vibration/alert notifications
+* Navigate campus safely and independently
+* Access navigation instructions without relying on sound
+* Receive clear visual notifications and alerts
+**Needs/Challenges:**
+* Cannot rely on audio directions or spoken alerts
+* Needs detailed visual directions and clear on-screen prompts
+**Devices used:** Smartphone (Android)
+**Tasks performed in the system:**
+* Sign-up and login
+* Enter course codes and section numbers
+* View and follow outdoor and indoor directions to the next scheduled class using text-based instructions and visual maps
+* View and follow outdoor and indoor directions to any selected building, room, or point of interest on campus using text and visual cues
+* Check shuttle schedules and receive notifications for the optimal departure time to reach the other campus on time
+* Receive estimated travel time and route options displayed visually or via vibration/alert notifications
 
-Persona 7
-Name: Smith
-User Type: Staff
-Background:
-Smith works in Concordia’s administrative offices and frequently navigates between buildings for meetings and administrative tasks. She has dyslexia, which makes reading long blocks of text difficult and time-consuming. While she is comfortable using technology, she prefers interfaces that rely on clear structure, visual cues, and concise wording.   
-Goals:
-Quickly identify the building and location of meetings
-Access campus information with minimal reading effort
-Navigate the app efficiently during a busy workday
-Save frequently visited rooms for quick and easy future access
-Needs/Challenges:
-Difficulty processing long or heavy-text content
-Prefers visual information over dense text
-Requires clear typography and consistent layout
-Devices used:
-Smartphone (iPhone)
-Tasks performed in the system:
-Sign-up and login
-Explore the campus map to locate administrative offices
-Tap on buildings to view summarized information
-View and follow outdoor and indoor directions to any selected building, room, or point of interest on campus
-Check shuttle schedules and be informed of the optimal departure time to reach the other campus on time
-Receive estimated travel time and route options
-Save frequently visited rooms or offices as favorites
+## Persona 7
+**Name:** Smith \
+**User Type:** Staff \
+**Background:** \
+Smith works in Concordia’s administrative offices and frequently navigates between buildings for meetings and administrative tasks. She has dyslexia, which makes reading long blocks of text difficult and time-consuming. While she is comfortable using technology, she prefers interfaces that rely on clear structure, visual cues, and concise wording.  \
+**Goals:**
+* Quickly identify the building and location of meetings
+* Access campus information with minimal reading effort
+* Navigate the app efficiently during a busy workday
+* Save frequently visited rooms for quick and easy future access
 
+**Needs/Challenges:**
+* Difficulty processing long or heavy-text content
+* Prefers visual information over dense text
+* Requires clear typography and consistent layout
 
-Persona 8
-Name: Ashley
-User Type: Visitor
-Background:
-Ashley is an alumni of Concordia University who has returned to campus as a guest lecturer. He has not been on campus in many years and is unfamiliar with recent buildings. He struggles with using smartphones and often finds mobile apps confusing and overwhelming. He typically uses his phone only for basic tasks such as calls and reading messages.  
-Goals:
-Quickly identify the building and location of the lecture he is scheduled to give
-Avoid getting lost or arriving late due to navigation difficulties
-Use the app without needing prior training or setup
-Needs/Challenges:
-Low confidence using mobile applications
-Difficulty understanding complex menus and icons
-Easily overwhelmed by too many features
-Requires clear instructions and minimal interaction
-Devices used:
-Smartphone (iPhone)
-Tasks performed in the system:
-Open the app and immediately view the campus map 
-Identify the correct campus (SGW or Loyola)
-Locate a specific building associated with his lecture
-View basic building information (name and location)
-View and follow outdoor and indoor directions to any selected building, room, or point of interest on campus
-Receive estimated travel time and route options
+**Devices used:** Smartphone (iPhone)
 
+**Tasks performed in the system:**
+* Sign-up and login
+* Explore the campus map to locate administrative offices
+* Tap on buildings to view summarized information
+* View and follow outdoor and indoor directions to any selected building, room, or point of interest on campus
+* Check shuttle schedules and be informed of the optimal departure time to reach the other campus on time
+* Receive estimated travel time and route options
+* Save frequently visited rooms or offices as favorites
 
-Persona 9
-Name: Andrew
-User Type: Student
-Background: Andrew is a first-year undergraduate student at Concordia University who uses a wheelchair for mobility. He has classes on both SGW and Loyola campuses and often needs to navigate unfamiliar buildings. While Andrew is familiar with using mobile apps for navigation, many of them fail to account for wheelchair accessibility, making it difficult to plan safe and efficient routes on campus. He relies on accurate information about accessible entrances, elevators, and ramps to move around campus independently.
- 
-Goals:
-Safely navigate campus using routes that are fully wheelchair accessible
-Arrive to class on time without needing assistance from others
-Receive accurate information about elevators, ramps, and automatic doors
+## Persona 8
+**Name:** Ashley \
+**User Type:** Visitor \
+**Background:** \
+Ashley is an alumni of Concordia University who has returned to campus as a guest lecturer. He has not been on campus in many years and is unfamiliar with recent buildings. He struggles with using smartphones and often finds mobile apps confusing and overwhelming. He typically uses his phone only for basic tasks such as calls and reading messages. \
+**Goals:**
+* Quickly identify the building and location of the lecture he is scheduled to give
+* Avoid getting lost or arriving late due to navigation difficulties
+* Use the app without needing prior training or setup
 
-Needs/Challenges:
-Requires routes that are fully wheelchair accessible
-May encounter inaccessible paths due to stairs, steep slopes, or construction
-Requires reliable accessibility information
-Devices used:
-Smartphone (iPhone)
-Tasks performed in the system:
-Sign-up and login
-Open the app and select an accessible navigation mode
-View the campus map with wheelchair-accessible routes
-Identify accessible entrances for selected buildings
-Locate elevators and accessible pathways inside buildings
-Receive turn-by-turn directions to avoid steps and barriers
-View estimated travel time based on accessible routes
+**Needs/Challenges:**
+* Low confidence using mobile applications
+* Difficulty understanding complex menus and icons
+* Easily overwhelmed by too many features
+* Requires clear instructions and minimal interaction
+
+**Devices used:** Smartphone (iPhone)
+
+**Tasks performed in the system:**
+* Open the app and immediately view the campus map 
+* Identify the correct campus (SGW or Loyola)
+* Locate a specific building associated with his lecture
+* View basic building information (name and location)
+* View and follow outdoor and indoor directions to any selected building, room, or point of interest on campus
+* Receive estimated travel time and route options
+
+## Persona 9
+**Name:** Andrew \
+**User Type:** Student \
+**Background:** \
+Andrew is a first-year undergraduate student at Concordia University who uses a wheelchair for mobility. He has classes on both SGW and Loyola campuses and often needs to navigate unfamiliar buildings. While Andrew is familiar with using mobile apps for navigation, many of them fail to account for wheelchair accessibility, making it difficult to plan safe and efficient routes on campus. He relies on accurate information about accessible entrances, elevators, and ramps to move around campus independently. \
+**Goals:**
+* Safely navigate campus using routes that are fully wheelchair accessible
+* Arrive to class on time without needing assistance from others
+* Receive accurate information about elevators, ramps, and automatic doors
+
+**Needs/Challenges:**
+* Requires routes that are fully wheelchair accessible
+* May encounter inaccessible paths due to stairs, steep slopes, or construction
+* Requires reliable accessibility information
+
+**Devices used:** Smartphone (iPhone)
+
+**Tasks performed in the system:**
+* Sign-up and login
+* Open the app and select an accessible navigation mode
+* View the campus map with wheelchair-accessible routes
+* Identify accessible entrances for selected buildings
+* Locate elevators and accessible pathways inside buildings
+* Receive turn-by-turn directions to avoid steps and barriers
+* View estimated travel time based on accessible routes
