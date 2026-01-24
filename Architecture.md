@@ -17,3 +17,13 @@
 # Component Diagram
 <img width="1327" height="572" alt="Component Diagram" src="https://github.com/user-attachments/assets/718b7d81-a650-423a-8f87-27e6063b75b8" />
 
+# External Libraries
+## Backend Framework – Gin (Go)
+The backend of the application is implemented using Gin, a lightweight and high-performance web framework written in Go. Gin provides a clean and minimal structure for building RESTful APIs, making it well suited for handling routing, middleware, and HTTP requests efficiently. Its strong performance characteristics and low overhead allow the backend to scale well while remaining easy to understand and maintain by the development team.
+## API Documentation – Swagger (OpenAPI)
+To ensure clear communication between frontend and backend teams, Swagger is used to document the REST API following the OpenAPI specification. Swagger provides an interactive interface that allows developers to explore available endpoints, understand request and response formats, and test API calls directly from the browser. This improves collaboration, reduces integration errors, and helps maintain up-to-date technical documentation throughout the development lifecycle.
+## Use of Google Maps API for Outdoor Navigation
+Google Maps API is used for outdoor navigation and transit-related features due to its mature routing engine and real-time data support. It enables accurate walking, driving, and public transportation directions, including routes between the SGW and Loyola campuses. Additionally, Google Maps provides access to outdoor points of interest and time-aware routing, which is essential for features such as shuttle service integration and directions based on the user’s current location. Its familiarity and reliability make it well-suited for guiding users across city streets and between campuses.
+## Indoor Mapping Support
+For indoor navigation, Mapbox’s support for vector layers and custom data sources allows the application to overlay indoor floor plans and highlight rooms, pathways, and points of interest. This approach enables the implementation of shortest-path routing, accessibility-aware navigation, and multi-floor directions without relying on external proprietary indoor mapping services. The flexibility of Mapbox ensures that indoor maps can be adapted to different buildings and accessibility requirements.
+
