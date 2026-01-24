@@ -13,3 +13,7 @@
 
 # Class Diagram
 ![Class Diagram](https://github.com/user-attachments/assets/f48d5595-baff-40b3-a125-97085c7c6a05)
+
+# Component Diagram
+<img width="1327" height="572" alt="Component Diagram" src="https://github.com/user-attachments/assets/718b7d81-a650-423a-8f87-27e6063b75b8" />
+
