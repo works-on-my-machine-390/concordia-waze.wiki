@@ -1,3 +1,7 @@
+# Diagrams
+
+All of our diagrams (Domain Model, Class Diagram, Component Diagram, ER model) can be found in this [folder](https://drive.google.com/drive/folders/179ryYjaKwGLIGCcVyU3MzKkNL3k6lV0Q?usp=sharing). Some of these diagrams are subject to change over the course of this project, it is therefore easier for us to store them outside of the wiki. 
+
 # Design Patterns
 * Strategy Pattern 
 > Strategy is a behavioral design pattern that allows us to define a family of algorithms, put each of them into a separate class, and make their objects interchangeable. In this project, it is used to encapsulate different routing algorithms, specifically for routing and accessibility-aware navigation. Our domain model already includes concepts such as routes, indoor maps, nodes, edges, and edge types (corridors, stairs, elevators), as well as an accessibility profile that indicates whether accessible routing is required. These elements imply that different routing behaviors may be needed depending on the user’s needs. This allows the system to dynamically select a routing strategy based on user accessibility preferences without modifying the core map or route classes. This design allows the routing behavior to vary dynamically based on the user’s accessibility profile without requiring changes to the core domain classes. It also makes the system easier to extend in the future, for instance by adding new strategies such as “fastest route”. 
@@ -10,10 +14,6 @@
 * Facade Pattern
 > Facade is a structural design pattern that provides a simplified, high-level interface to a set of complex subsystems. In this project, it is used to encapsulate the full routing workflow behind a single entry point (e.g., NavigationFacade), so that the rest of the application can request routes without dealing with internal details such as indoor vs. outdoor routing, multi-campus navigation, multi-floor indoor graphs, accessibility constraints, or the integration of points of interest. The campus requirements include outdoor directions, indoor directions across floors and buildings, cross-campus navigation, accessible routing, and POI support, which collectively imply a non-trivial routing pipeline. By delegating route computation to an internal RoutingEngine that coordinates the different route graphs and data sources (e.g., indoor/outdoor graphs and POI data), the facade keeps the client code clean and reduces coupling. This design improves maintainability and makes it easier to evolve the routing pipeline over time (for example, by refining indoor pathfinding or adding new routing constraints) without impacting the rest of the application.
 <img width="623" height="369" alt="Screenshot 2026-01-23 092056" src="https://github.com/user-attachments/assets/664dd9bd-8215-4ac6-8139-b688a4901e20" />
-
-# Diagrams
-
-All of our diagrams (Domain Model, Class Diagram, Component Diagram, ER model) can be found in this [folder](https://drive.google.com/drive/folders/179ryYjaKwGLIGCcVyU3MzKkNL3k6lV0Q?usp=sharing). Some of these diagrams are subject to change over the course of this project, it is therefore easier for us to store them outside of the wiki. 
 
 # External Libraries
 ## Backend Framework – Gin (Go)
