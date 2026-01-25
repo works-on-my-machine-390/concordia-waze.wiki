@@ -232,6 +232,8 @@ Andrew is a first-year undergraduate student at Concordia University who uses a 
 
 ***
 # Mockups
+## Link to Figma (view only)
+https://www.figma.com/design/MoTFHZUOHbvEBoC7bp7TNq/UI-Design-Sheet?node-id=0-1&t=rhCtRQEDKSGqp1De-1
 ## Home Page 
 **Personnas:**
 Sofia (student), Jordan (visitor with visual impairment), Mohamad (international student), Marie (professor with motor impairment), James (blind student), Lara (deaf student), Smith (dyslexic staff member), Ashley (low-tech visitor) and Andrew (student using a wheelchair) all have access to the home page when opening the app for the first time. 
