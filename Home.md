@@ -9,7 +9,7 @@ Concordia Waze is a mobile application developed by the â€œWorks on My Machineâ€
 | Name                 | Student ID | GitHub Profile |
 |:--------------------:|:----------:|:--------------:|
 | Amal Sabsabi        | 40273376    | [amal-sabs](https://github.com/amal-sabs) |
-| Mia Moreau          | 40275499    | [MiaM27](https://github.com/MiaM27) |
+| Mia Moreau          | 40275499    | [MiaM27](https://github.com/mia-moreau) |
 | Pamela Daniel       | 40286602    | [bypameladaniel](https://github.com/bypameladaniel) |
 | Duc Vinh Lam        | 40282959    | [eplxy](https://github.com/eplxy)| 
 | Victor Bruson       | 40284702    | [VictorBruson](https://github.com/VictorBruson) |
