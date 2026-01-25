@@ -228,7 +228,27 @@ Andrew is a first-year undergraduate student at Concordia University who uses a 
 
 ***
 # Equity
+The goal of Concordia Waze is to provide equitable access to campus navigation for users with diverse abilities, backgrounds and levels of technical proficiency. The design of the application ensures that all users regardless of physical, cognitive and situational limitations can navigate the campus independently and effectively. 
 
+## Accessibility for users with visual impairment
+To support users who are blind, the application is designed to be fully compatible with screen readers such as VoiceOver (iOS) and TalkBack (Android). Navigation instructions are provided through clear and structured audio turn-by-turn guidance that does not rely on visual cues. 
+
+For users with color blindness, the interface avoids using color as the sole means of conveying information. Routes, buildings, and navigation paths are differentiated using high-contrast patterns, shapes, icons and text labels. 
+
+## Accessibility for users with hearing impairment
+Users who are deaf or hard of hearing are supported through fully visual navigation. All instructions are presented through text-based directions, clear visual maps, icons and prompts. Important alerts (such as shuttle departure reminders or “next class starting soon” reminders) are delivered visually and through vibration rather than audio notifications to ensure that no critical information is conveyed exclusively through sound. 
+
+## Accessibility for users with motor impairment
+To accommodate users with limited hand mobility or motor impairments, the application minimizes the need for precise gestures such as pinching, dragging or prolonged interactions. Large and easily clickable buttons are used through the interface, and navigation flow is designed to require as few steps as possible. This reduces physical effort and improves usability during one-handed or limited-mobility use. 
+
+## Accessibility for users with mobility disabilities 
+When accessibility mode is activated, the application provides wheelchair-accessible navigation options that prioritize, when possible, routes with ramps, elevators, automatic doors and accessible entrances. This allows users with mobility disabilities to plan safe routes without needing external assistance.
+
+## Accessibility for users with reading difficulties and users with limited proficiency in English/French
+Users with dyslexia are supported through concise wording, clear visual typography hierarchy and structured layout. The application avoids long blocks of text and relies instead on universally recognized icons/symbols, which also benefits users with limited proficiency in English/French. 
+
+## Equity for visitors and low-tech users
+To reduce barriers for visitors and users with low-tech abilities, the app does not require account creation. The interface is intentionally simple with minimal setup, clear labels and limited features. Users can quickly access campus maps and directions without prior training or knowledge of Concordia, ensuring equitable access for first-time and low-tech users. 
 
 ***
 # Mockups
