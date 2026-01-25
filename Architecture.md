@@ -11,19 +11,36 @@
 > Facade is a structural design pattern that provides a simplified, high-level interface to a set of complex subsystems. In this project, it is used to encapsulate the full routing workflow behind a single entry point (e.g., NavigationFacade), so that the rest of the application can request routes without dealing with internal details such as indoor vs. outdoor routing, multi-campus navigation, multi-floor indoor graphs, accessibility constraints, or the integration of points of interest. The campus requirements include outdoor directions, indoor directions across floors and buildings, cross-campus navigation, accessible routing, and POI support, which collectively imply a non-trivial routing pipeline. By delegating route computation to an internal RoutingEngine that coordinates the different route graphs and data sources (e.g., indoor/outdoor graphs and POI data), the facade keeps the client code clean and reduces coupling. This design improves maintainability and makes it easier to evolve the routing pipeline over time (for example, by refining indoor pathfinding or adding new routing constraints) without impacting the rest of the application.
 <img width="623" height="369" alt="Screenshot 2026-01-23 092056" src="https://github.com/user-attachments/assets/664dd9bd-8215-4ac6-8139-b688a4901e20" />
 
-# Class Diagram
-![Class Diagram](https://github.com/user-attachments/assets/f48d5595-baff-40b3-a125-97085c7c6a05)
+# Diagrams
 
-# Component Diagram
-<img width="1327" height="572" alt="Component Diagram" src="https://github.com/user-attachments/assets/718b7d81-a650-423a-8f87-27e6063b75b8" />
+All of our diagrams (Domain Model, Class Diagram, Component Diagram, ER model) can be found in this [folder](https://drive.google.com/drive/folders/179ryYjaKwGLIGCcVyU3MzKkNL3k6lV0Q?usp=sharing). Some of these diagrams are subject to change over the course of this project, it is therefore easier for us to store them outside of the wiki. 
 
 # External Libraries
 ## Backend Framework – Gin (Go)
 The backend of the application is implemented using Gin, a lightweight and high-performance web framework written in Go. Gin provides a clean and minimal structure for building RESTful APIs, making it well suited for handling routing, middleware, and HTTP requests efficiently. Its strong performance characteristics and low overhead allow the backend to scale well while remaining easy to understand and maintain by the development team.
+| Pros | Cons |
+| ------------- |:-------------:|
+| High performance and low latency due to Go's efficient concurrency model      | Smaller ecosystem compared to JavaScript-based frameworks     |
+| Built-in middleware support for logging, authentication, and error handling      | Learning curve for team members     |
+| Strong typing in Go reduces runtime errors and improves code reliability      | Less flexibility for rapid prototyping     |
 ## API Documentation – Swagger (OpenAPI)
 To ensure clear communication between frontend and backend teams, Swagger is used to document the REST API following the OpenAPI specification. Swagger provides an interactive interface that allows developers to explore available endpoints, understand request and response formats, and test API calls directly from the browser. This improves collaboration, reduces integration errors, and helps maintain up-to-date technical documentation throughout the development lifecycle.
+| Pros  | Cons |
+| ------------- |:-------------:|
+| Provides a standardized and clear API contract between frontend and backend      | Requires manual effort to maintain annotations and specifications     |
+| Interactive UI allows developers to test endpoints directly      | Risk of outdated documentation if not kept in sync with the code     |
+| Improves onboarding and reduces integration errors     | Adds additional configuration complexity to the backend     |
 ## Use of Google Maps API for Outdoor Navigation
 Google Maps API is used for outdoor navigation and transit-related features due to its mature routing engine and real-time data support. It enables accurate walking, driving, and public transportation directions, including routes between the SGW and Loyola campuses. Additionally, Google Maps provides access to outdoor points of interest and time-aware routing, which is essential for features such as shuttle service integration and directions based on the user’s current location. Its familiarity and reliability make it well-suited for guiding users across city streets and between campuses.
-## Indoor Mapping Support
+| Pros  | Cons |
+| ------------- |:-------------:|
+| Highly reliable outdoor routing and navigation      | Limited support for custom indoor navigation     |
+| Supports multiple transportation modes      | Subject to usage quotas and potential pricing costs     |
+## Indoor Mapping Support - Mapbox
 For indoor navigation, Mapbox’s support for vector layers and custom data sources allows the application to overlay indoor floor plans and highlight rooms, pathways, and points of interest. This approach enables the implementation of shortest-path routing, accessibility-aware navigation, and multi-floor directions without relying on external proprietary indoor mapping services. The flexibility of Mapbox ensures that indoor maps can be adapted to different buildings and accessibility requirements.
+| Pros  | Cons |
+| ------------- |:-------------:|
+| Full control over map styling and custom vector layors      | Increased development effort for routing logic     |
+| Supports SVG and vector-based indoor maps      | Requires manual creation and maintenance of indoor map data     |
+
 
