@@ -225,3 +225,31 @@ Andrew is a first-year undergraduate student at Concordia University who uses a 
 * Locate elevators and accessible pathways inside buildings
 * Receive turn-by-turn directions to avoid steps and barriers
 * View estimated travel time based on accessible routes
+
+***
+# Equity
+
+
+***
+# Mockups
+## Home Page 
+**Personnas:**
+Sofia (student), Jordan (visitor with visual impairment), Mohamad (international student), Marie (professor with motor impairment), James (blind student), Lara (deaf student), Smith (dyslexic staff member), Ashley (low-tech visitor) and Andrew (student using a wheelchair) all have access to the home page when opening the app for the first time. 
+
+<img width="627" height="679" alt="Screenshot 2026-01-24 at 8 00 45 PM" src="https://github.com/user-attachments/assets/ef762018-82f1-43d2-919c-ad8009e10ab9" />
+
+## Sign Up and Sign In 
+**Personnas:**
+Sofia (student), Jordan (visitor with visual impairment), Mohamad (international student), Marie (professor with motor impairment), James (blind student), Lara (deaf student), Smith (dyslexic staff member), Ashley (low-tech visitor) and Andrew (student using a wheelchair) all have access to the Sign Up/Sign In pages by selecting the corresponding button on the home page. These pages are also accessible through a dedicated option in the menu (if user decides to sign up/sign in later).
+### Sign Up
+<img width="655" height="522" alt="Screenshot 2026-01-24 at 7 52 43 PM" src="https://github.com/user-attachments/assets/d9caaefb-ba5e-4b2b-9911-4d752adcdd03" />
+
+
+### Sign In
+<img width="655" height="522" alt="Screenshot 2026-01-24 at 7 52 57 PM" src="https://github.com/user-attachments/assets/44dee93f-13d5-4272-9d7f-9a3880028b01" />
+
+## Feature 1: Explore the Campus Map
+**Personnas:**
+Sofia (student), Jordan (visitor with visual impairment), Mohamad (international student), Marie (professor with motor impairment), James (blind student), Lara (deaf student), Smith (dyslexic staff member), Ashley (low-tech visitor) and Andrew (student using a wheelchair) all have access to the campus map after sig up/sign in or after choosing the option to use the app without account.
+
+<img width="655" height="525" alt="Screenshot 2026-01-24 at 7 55 33 PM" src="https://github.com/user-attachments/assets/81173493-469b-496f-96d0-889f23dd3829" />
