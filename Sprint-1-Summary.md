@@ -1,6 +1,9 @@
 Sprint 1 focused on establishing the technical and organizational foundations of the Concordia Waze project. The primary objective of this sprint was to prepare the project for future feature development through project setup, architectural design, and documentation, rather than implementing user-facing functionality.
+
 During this sprint, the project repository was created and structured, and both the frontend and backend environments were initialized. Continuous integration and testing workflows were configured and the application was made runnable, with clear setup and execution instructions documented in the project README. In parallel, the required architectural and design artifacts were produced, including the system architecture overview, domain model, component diagram, ER diagram and class diagram, as documented in the project wiki.
+
 No user stories were planned or committed for Sprint 1. As a result, no user stories were implemented or completed during this sprint, and project velocity cannot be determined at this stage. User stories were defined and organized in the backlog, with implementation scheduled to begin in Sprint 2.
+
 Overall, Sprint 1 successfully established a stable and well-documented baseline to allow the team to transition into feature-driven development in subsequent sprints.
 
 ### User Story Tracking 
