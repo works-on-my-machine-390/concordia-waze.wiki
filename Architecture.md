@@ -1,3 +1,12 @@
+# Overview of Architecture
+
+Our system follows a layered architecture to separate concerns, improve maintainability, and make the codebase easier to test and extend. Each layer has a clear responsibility and communicates only with the layers directly above or below it. The main layers in our architecture are: 
+
+* **Presentation Layer:** This layer is responsible for the user interface and user interactions. It displays information and collects user inputs to send and receive from the lower layers.
+* **Application Layer:** This layer contains the services that the presentation layer calls to retrieve and send any necessary information to the backend. It is the layer serving as the facade for the deeper layers of our application.
+* **Domain Layer:** This layer contains the core business logic and domain models. It processes the user inputs, enforcing business rules and acts as the intermediary layer between the upper layers and lower layers such as those responsible for data persistence.
+* **Persistence Layer:** This layer is responsible for persisting and retrieving the data to and from our database(s) and data sources. It provides the data to the upper layers.
+
 # Diagrams
 
 All of our diagrams (Domain Model, Class Diagram, Component Diagram, ER model) can be found in this [folder](https://drive.google.com/drive/folders/179ryYjaKwGLIGCcVyU3MzKkNL3k6lV0Q?usp=sharing). Some of these diagrams are subject to change over the course of this project, it is therefore easier for us to store them outside of the wiki. 
