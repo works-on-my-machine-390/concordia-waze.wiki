@@ -6,7 +6,7 @@ No user stories were planned or committed for Sprint 1. As a result, no user sto
 
 Overall, Sprint 1 successfully established a stable and well-documented baseline to allow the team to transition into feature-driven development in subsequent sprints.
 
-### User Story Tracking 
+### User Story Tracking Table
 _No user stories were planned or committed for Sprint 1, as the sprint focused exclusively on project setup and documentation. Consequently, no user stories were implemented during this sprint, and a user story tracking table is not applicable._
 
 ### Project Velocity
