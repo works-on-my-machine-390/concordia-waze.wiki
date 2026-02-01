@@ -19,3 +19,7 @@ Concordia Waze is a mobile application developed by the â€œWorks on My Machineâ€
 | Alexandre Catellier | 40281048    | [catalexandre](https://github.com/catalexandre) |
 | Manel Hellou        | 40284245    | [manelhellou](https://github.com/manelhellou)|
 | Moeid Abbasi        | 40201670    | [moeidabbasi](https://github.com/moeidabbasi)|
+
+## Meeting Minutes
+
+All of our meeting minutes are being documented on a [Google Doc](https://docs.google.com/document/d/1tJP_41jl3aVr7vtHCfq5OTSvsT4EOTUwtCoq326Xd_U/edit?usp=sharing) with different tabs for each meeting. 
