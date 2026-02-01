@@ -49,83 +49,6 @@ Jordan is visiting the campus for the first time to attend a campus event. Jorda
 * View and follow outdoor and indoor directions to selected destination
 * View the campus map with clearly labeled buildings
 
-
-## Visual-First International Student
-**Name:** Mohamad \
-**User Type:** Student \
-**Background:** \
-Ahmed is a new international student with limited proficiency in English and French. He is 20 years old and has moderate technical proficiency. He is not familiar with the campus, nor the areas surrounding it.  \
-**Goals:**
-* Understand campus layout with minimal text
-* Navigate visually rather than textually
-
-**Needs/Challenges:**
-* Clear navigation that does not rely on text
-* Use of icons and images
-* Use simple labels and universally recognized icons
-* Identify buildings through symbols and images
-* Reliable guidance for both indoor and outdoor navigation to certain rooms and points of interest
-
-**Devices used:** Smartphone (iPhone)
-
-**Tasks performed in the system:**
-* Sign up and login
-* Enter course codes and section numbers
-* View and follow outdoor and indoor directions to the next scheduled class
-* View and follow outdoor and indoor directions to any selected building/room/point of interest in the campus
-* Check shuttle schedules and be informed of the optimal departure time to reach the other campus on time
-* Receive estimated travel time and route options
-
-
-## Motor-Impaired Faculty Member
-**Name:** Marie \
-**User Type:** Faculty \
-**Background:** \
-Marie is a professor at Concordia University who teaches classes across multiple buildings on campus. She has a motor impairment affecting her hand mobility, which makes precise touch gestures and prolonged phone usage difficult. She is familiar with campus but may need assistance when navigating less frequently used buildings or when rooms change. \
-**Goals:**
-* Quickly identify the building and location of her next class or meeting
-* Navigate campus with minimal interaction effort. 
-* Access information without unnecessary steps.
-
-**Needs/Challenges:**
-* Difficulty performing fine motor gestures such as pinching or dragging
-* Needs large, easily reachable buttons and simple interactions
-* Requires predictable and consistent navigation patterns
-
-**Devices used:** Smartphone (iPhone)
-
-**Tasks performed in the system:**
-* Sign up and login
-* Enter course codes and section numbers
-* View and follow outdoor and indoor directions to the next scheduled class
-* View and follow outdoor and indoor directions to any selected building/room/point of interest in the campus
-* Check shuttle schedules and be informed of the optimal departure time to reach the other campus on time
-* Receive estimated travel time and route options
-
-
-## Blind Independent Navigator
-**Name:** James \
-**User Type:** Student \
-**Background:** \
-James is a second-year undergraduate student at Concordia University who is completely blind. He navigates campus (both SGW and Loyola) independently using a white cane and relies heavily on screen readers and audio-based mobile apps that convey information through sounds and vibrations. He is experienced with assistive technology and depends on it to locate buildings, follow routes, and travel safely around campus. \
-**Goals:**
-* Navigate safely and independently between campus locations
-* Navigate through audio and haptic feedback instead of visual or text-based instructions
-
-**Needs/Challenges:**
-* Requires non-visual navigation and feedback
-* Needs accurate turn-by-turn audio directions
-
-**Devices used:** iPhone with VoiceOver enabled
-
-**Tasks performed in the system:**
-* Sign-up and login using a screen reader–accessible interface
-* Enter course codes and section numbers using accessible form fields
-* Receive and follow audio-based outdoor and indoor directions to the next scheduled class
-* Receive and follow step-by-step audio-based outdoor and indoor directions to any selected building, room, or point of interest on campus
-* Check shuttle schedules through spoken output and receive notifications for the optimal departure time to reach the other campus on time
-* Receive estimated travel time and route options through audio and haptic feedback
-
 ## Deaf Visual Navigator
 **Name:** Lara \
 **User Type:** Student \
@@ -137,8 +60,10 @@ Lara is a first-year student at Concordia University who is completely deaf. She
 * Receive clear visual notifications and alerts
 **Needs/Challenges:**
 * Cannot rely on audio directions or spoken alerts
-* Needs detailed visual directions and clear on-screen prompts
-**Devices used:** Smartphone (Android)
+* Needs detailed visual directions and clear on-screen prompts \
+
+**Devices used:** Smartphone (Android) \
+
 **Tasks performed in the system:**
 * Sign-up and login
 * Enter course codes and section numbers
@@ -173,32 +98,6 @@ Smith works in Concordia’s administrative offices and frequently navigates bet
 * Check shuttle schedules and be informed of the optimal departure time to reach the other campus on time
 * Receive estimated travel time and route options
 * Save frequently visited rooms or offices as favorites
-
-## Low-Tech Alumni Guest Lecturer
-**Name:** Ashley \
-**User Type:** Visitor \
-**Background:** \
-Ashley is an alumni of Concordia University who has returned to campus as a guest lecturer. He has not been on campus in many years and is unfamiliar with recent buildings. He struggles with using smartphones and often finds mobile apps confusing and overwhelming. He typically uses his phone only for basic tasks such as calls and reading messages. \
-**Goals:**
-* Quickly identify the building and location of the lecture he is scheduled to give
-* Avoid getting lost or arriving late due to navigation difficulties
-* Use the app without needing prior training or setup
-
-**Needs/Challenges:**
-* Low confidence using mobile applications
-* Difficulty understanding complex menus and icons
-* Easily overwhelmed by too many features
-* Requires clear instructions and minimal interaction
-
-**Devices used:** Smartphone (iPhone)
-
-**Tasks performed in the system:**
-* Open the app and immediately view the campus map 
-* Identify the correct campus (SGW or Loyola)
-* Locate a specific building associated with his lecture
-* View basic building information (name and location)
-* View and follow outdoor and indoor directions to any selected building, room, or point of interest on campus
-* Receive estimated travel time and route options
 
 ## Wheelchair-Accessible Route Planner
 **Name:** Andrew \
