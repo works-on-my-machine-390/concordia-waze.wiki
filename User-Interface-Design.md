@@ -60,9 +60,9 @@ Lara is a first-year student at Concordia University who is completely deaf. She
 * Receive clear visual notifications and alerts
 **Needs/Challenges:**
 * Cannot rely on audio directions or spoken alerts
-* Needs detailed visual directions and clear on-screen prompts \
+* Needs detailed visual directions and clear on-screen prompts 
 
-**Devices used:** Smartphone (Android) \
+**Devices used:** Smartphone (Android) 
 
 **Tasks performed in the system:**
 * Sign-up and login
