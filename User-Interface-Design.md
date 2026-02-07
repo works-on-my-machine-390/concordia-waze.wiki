@@ -164,4 +164,6 @@ Sofia (student), Jordan (visitor with visual impairment),  Lara (deaf student), 
 **Personnas:**
 Sofia (student), Jordan (visitor with visual impairment), Lara (deaf student), Smith (dyslexic staff member), and Andrew (student using a wheelchair) all have access to the campus map after sig up/sign in or after choosing the option to use the app without account.
 
-<img width="655" height="525" alt="Screenshot 2026-01-24 at 7 55 33 PM" src="https://github.com/user-attachments/assets/81173493-469b-496f-96d0-889f23dd3829" />
+<img width="1245" height="892" alt="image" src="https://github.com/user-attachments/assets/7de75947-a5ba-44f2-b388-d6900a2f330a" />
+
+<img width="1236" height="871" alt="image" src="https://github.com/user-attachments/assets/767e9aba-7f90-4be0-b6ba-2be99d2fdaaa" />
