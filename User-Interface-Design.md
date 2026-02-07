@@ -149,17 +149,16 @@ https://www.figma.com/design/MoTFHZUOHbvEBoC7bp7TNq/UI-Design-Sheet?node-id=0-1&
 **Personnas:**
 Sofia (student), Jordan (visitor with visual impairment), Lara (deaf student), Smith (dyslexic staff member), and Andrew (student using a wheelchair) all have access to the home page when opening the app for the first time. 
 
-<img width="627" height="679" alt="Screenshot 2026-01-24 at 8 00 45 PM" src="https://github.com/user-attachments/assets/ef762018-82f1-43d2-919c-ad8009e10ab9" />
+<img width="556" height="603" alt="Screenshot 2026-02-07 at 2 43 07 PM" src="https://github.com/user-attachments/assets/1a94a58a-04b1-49ab-846b-92f19a43c84e" />
 
 ## Sign Up and Sign In 
 **Personnas:**
 Sofia (student), Jordan (visitor with visual impairment),  Lara (deaf student), Smith (dyslexic staff member), and Andrew (student using a wheelchair) all have access to the Sign Up/Sign In pages by selecting the corresponding button on the home page. These pages are also accessible through a dedicated option in the menu (if user decides to sign up/sign in later).
 ### Sign Up
-<img width="655" height="522" alt="Screenshot 2026-01-24 at 7 52 43 PM" src="https://github.com/user-attachments/assets/d9caaefb-ba5e-4b2b-9911-4d752adcdd03" />
-
+<img width="561" height="603" alt="Screenshot 2026-02-07 at 2 43 43 PM" src="https://github.com/user-attachments/assets/af897829-3501-4cfc-9acc-d9fa1d04f567" />
 
 ### Sign In
-<img width="655" height="522" alt="Screenshot 2026-01-24 at 7 52 57 PM" src="https://github.com/user-attachments/assets/44dee93f-13d5-4272-9d7f-9a3880028b01" />
+<img width="574" height="603" alt="Screenshot 2026-02-07 at 2 43 52 PM" src="https://github.com/user-attachments/assets/83576561-be33-4434-a80c-0b46a6c035c2" />
 
 ## Feature 1: Explore the Campus Map
 **Personnas:**
