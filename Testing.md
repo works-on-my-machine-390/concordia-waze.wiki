@@ -28,6 +28,7 @@ The partially accepted test requires minor improvements:
 - Rejected: 
 
 # E2E Tests
+End-to-End (E2E) testing validates the complete application flow from the user's perspective. These tests simulate real user interactions. We screen record the tests and include them in our acceptance tests as comments to demonstrate to the Product Owner that they do in fact work. 
 ## Setup - iOS
 1. `java -version` \
 It needs to be version 17 or higher
@@ -53,6 +54,12 @@ During install, must check Android SDK, Android Virtual Device (AVD), Android Em
 4. [Install Maestro](https://docs.maestro.dev/getting-started/installing-maestro)
 Follow the instructions on the website to download Maestro.
 
+## E2E Test Coverage
+| Test Name            | Objective                                                | E2E Test Link | Related Acceptance Test |
+|----------------------|----------------------------------------------------------|--------------|--------------------------|
+| Registration    | Verify that a new user can successfully create an account | [View Test](https://github.com/works-on-my-machine-390/concordia-waze/issues/61) | [Acceptance Test 0.1](https://github.com/works-on-my-machine-390/concordia-waze/issues/83) |
+| Login           | Verify that an existing user can authenticate | [View Test](https://github.com/works-on-my-machine-390/concordia-waze/issues/61) | [Acceptance Test 0.2](https://github.com/works-on-my-machine-390/concordia-waze/issues/92) |
+| Select Start and Destination Buildings          | Verify that a user can select a start and destination building | [View Test](https://github.com/works-on-my-machine-390/concordia-waze/issues/162) | [Acceptance Test 2.1](https://github.com/works-on-my-machine-390/concordia-waze/issues/113) |
 
 # Usability Testing
 
