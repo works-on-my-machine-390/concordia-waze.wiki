@@ -64,6 +64,7 @@ Authors: Soukayna, Wissem, Alexander
 * Added JWT Bearer security definition to Swagger for testing protected routes.
 
 **Review Participation**
+
 Reviewers: Alexandre, Steven
 
 Author: Amal
@@ -88,6 +89,7 @@ Author: Amal
 * Replaced most static image icons with Expo Vector Icons
 
 **Review Participation**
+
 Reviewer: Steven
 
 Authors: Houda and Manel
@@ -110,6 +112,7 @@ Authors: Houda and Manel
 * Removed misalignment issue
 
 **Review Participation**
+
 Reviewer: Manel
 
 Author: Steven
@@ -137,6 +140,7 @@ This release was focused on implementing the outdoor directions feature which in
 * Added @Security BearerAuth annotation for endpoints requiring JWT.
 
 **Review Participation**
+
 Reviewer: Steven
 
 Author: Amal
@@ -155,6 +159,7 @@ Author: Amal
 * Implement a method such as validateHistoryItem()
 
 **Review Participation**
+
 Reviewer: Alexandre
 
 Author: Pamela
