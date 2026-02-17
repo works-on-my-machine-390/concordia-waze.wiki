@@ -29,6 +29,11 @@ The partially accepted test requires minor improvements:
 
 # E2E Tests
 End-to-End (E2E) testing validates the complete application flow from the user's perspective. These tests simulate real user interactions. We screen record the tests and include them in our acceptance tests as comments to demonstrate to the Product Owner that they do in fact work. 
+
+We chose Maestro as our end-to-end (E2E) automation framework because it is lightweight, easy to configure, and specifically designed for testing user flows in mobile and cross-platform applications. Maestro allows us to define test scenarios in a clear YAML format, making the tests readable, maintainable, and easy for all team members to understand. Additionally, Maestro does not require complex setup, browser drivers, or heavy dependencies, which simplifies integration into our development workflow.
+
+We considered other automation tools such as Cypress. However, it is more suited for web-based browser automation and often requires more configuration and maintenance. Since our goal is to test full user interactions at the system level with minimal overhead, Maestro provides a more streamlined solution. Its simplicity, fast execution, and suitability for our application architecture made it the most appropriate choice for our project.
+
 ## Setup - iOS
 1. `java -version` \
 It needs to be version 17 or higher
