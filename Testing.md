@@ -16,7 +16,7 @@ Acceptance testing ensures that each implemented feature meets the defined accep
 
 The partially accepted test requires minor improvements:
 - Some building information was missing for [US 1.5](https://github.com/works-on-my-machine-390/concordia-waze/issues/108)
-- Add opening hours and icons for metro access and shuttle bus stop
+- Add [opening hours](https://github.com/works-on-my-machine-390/concordia-waze/issues/151) and [icons for metro access](https://github.com/works-on-my-machine-390/concordia-waze/issues/152) and [shuttle bus stop](https://github.com/works-on-my-machine-390/concordia-waze/issues/154)
 
 ### Sprint 3 Acceptance Summary
 
