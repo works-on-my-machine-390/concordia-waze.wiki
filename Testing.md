@@ -18,6 +18,15 @@ The partially accepted test requires minor improvements:
 - Some building information was missing for [US 1.5](https://github.com/works-on-my-machine-390/concordia-waze/issues/108)
 - Add opening hours and icons for metro access and shuttle bus stop
 
+### Sprint 3 Acceptance Summary
+
+[Acceptance Test Issues](https://github.com/works-on-my-machine-390/concordia-waze/issues?q=is%3Aissue%20state%3Aopen%20type%3A%22Acceptance%20Testing%22%20milestone%3Asprint-3)
+
+- Total Acceptance Tests: 9
+- Fully Accepted: 
+- Partially Accepted: 
+- Rejected: 
+
 # E2E Tests
 ## Setup - iOS
 1. `java -version` \
