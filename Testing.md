@@ -57,6 +57,8 @@ During install, must check Android SDK, Android Virtual Device (AVD), Android Em
  * Finish and Launch 
  * You can check if ADB sees it by running adb devices in your PowerShell
 4. [Install Maestro](https://docs.maestro.dev/getting-started/installing-maestro)
+5. Run E2E tests
+run: `maestro test .maestro/flows/`
 Follow the instructions on the website to download Maestro.
 
 ## E2E Test Coverage
