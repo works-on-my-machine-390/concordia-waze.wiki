@@ -3,6 +3,20 @@
 # Test Code Coverage
 
 # Acceptance Testing
+Acceptance testing ensures that each implemented feature meets the defined acceptance criteria and satisfies the Product Owner. We create an issue of type acceptance test for each user story. The description includes a link to the user story issue as well as the acceptance criteria. We created a [template](https://github.com/works-on-my-machine-390/concordia-waze/blob/main/.github/ISSUE_TEMPLATE/acceptance-test.md) to simplify its creation. 
+
+### Sprint 2 Acceptance Summary
+
+[Acceptance Test Issues](https://github.com/works-on-my-machine-390/concordia-waze/issues?q=is%3Aissue%20state%3Aclosed%20milestone%3Asprint-2%20type%3A%22Acceptance%20Testing%22)
+
+- Total Acceptance Tests: 9
+- Fully Accepted: 8
+- Partially Accepted: 1
+- Rejected: 0
+
+The partially accepted test requires minor improvements:
+- Some building information was missing for [US 1.5](https://github.com/works-on-my-machine-390/concordia-waze/issues/108)
+- Add opening hours and icons for metro access and shuttle bus stop
 
 # E2E Tests
 ## Setup - iOS
