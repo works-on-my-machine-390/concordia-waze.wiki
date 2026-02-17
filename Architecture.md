@@ -1,3 +1,14 @@
+# Key Technology Decisions
+| Technology            | Why                                                                 | Alternative                          |
+|----------------------|----------------------------------------------------------------------|--------------------------------------|
+| React Native + Expo  | 3 platforms with a single codebase and Expo simplifies deployment + testing | Flutter (Steeper learning curve)     |
+| Go + Gin             | Simple development and new language for the team                    | Node.js/Express (Less performant)    |
+| JWT                  | Stateless, scalable, no server-side sessions                        | Session-based                        |
+| Google Places API    | Rich building imagery and trusted data source                       | Our own images and data              |
+| Bun                  | Much faster than npm                                                | npm                                  |
+| In-Memory JSON       | Simple deployment and no DB setup for read-only data                | SQLite                               |
+| React Native Maps    | Best map library considering React Native                           | Mapbox                               |
+
 # Overview of Architecture
 
 Our system follows a layered architecture to separate concerns, improve maintainability, and make the codebase easier to test and extend. Each layer has a clear responsibility and communicates only with the layers directly above or below it. The main layers in our architecture are: 
