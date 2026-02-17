@@ -7,9 +7,26 @@ Our system follows a layered architecture to separate concerns, improve maintain
 * **Domain Layer:** This layer contains the core business logic and domain models. It processes the user inputs, enforcing business rules and acts as the intermediary layer between the upper layers and lower layers such as those responsible for data persistence.
 * **Persistence Layer:** This layer is responsible for persisting and retrieving the data to and from our database(s) and data sources. It provides the data to the upper layers.
 
+<img width="841" height="701" alt="ArchitectureDiagram drawio" src="https://github.com/user-attachments/assets/02c8e0a3-9186-4fa0-9f02-3e92510a5184" />
+
 # Diagrams
 
-All of our diagrams (Domain Model, Class Diagram, Component Diagram, ER model) can be found in this [folder](https://drive.google.com/drive/folders/179ryYjaKwGLIGCcVyU3MzKkNL3k6lV0Q?usp=sharing). Some of these diagrams are subject to change over the course of this project, it is therefore easier for us to store them outside of the wiki. 
+All of our diagrams (Domain Model, Class Diagram, Component Diagram, ER model) can be found in this [folder](https://drive.google.com/drive/folders/179ryYjaKwGLIGCcVyU3MzKkNL3k6lV0Q?usp=sharing). We have added the latest version to our wiki. Some of these diagrams are subject to change over the course of this project. 
+## Domain Model
+
+<img width="1691" height="1036" alt="Domain_Model drawio" src="https://github.com/user-attachments/assets/b9ef32bb-aa91-4880-b5c5-609060631188" />
+
+## Class Diagram
+
+<img width="1987" height="1509" alt="Class Diagram drawio" src="https://github.com/user-attachments/assets/dbaa7ba4-1f32-447d-b57c-91f460862919" />
+
+## Component Diagram
+
+<img width="512" height="221" alt="component diagram" src="https://github.com/user-attachments/assets/42e734b5-2c14-40fb-9ca7-f3e2f666a600" />
+
+## ER Model
+
+<img width="1431" height="761" alt="ER Diagram drawio" src="https://github.com/user-attachments/assets/cdb80f26-32ce-44da-b9c9-50c296912cf7" />
 
 # Design Patterns
 * Strategy Pattern 
