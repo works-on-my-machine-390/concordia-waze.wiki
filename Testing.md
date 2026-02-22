@@ -69,7 +69,7 @@ run: `maestro test .maestro/flows/`
 
 # Usability Testing
 
-## Usability Testing Options – Pros and Cons
+## Usability Testing Tool Options – Pros and Cons
 
 | Option | Pros | Cons |
 |--------|------|------|
