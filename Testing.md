@@ -97,7 +97,29 @@ The team ended up selecting Lyssna as the primary usability testing tool as it i
 ## User Group Characteristics / Load Characteristics
 
 **Intended End-Users:**
+1. University Students
+> Age range 18-30. Includes undergraduate and graduate students. Multi-campus commuters. Moderate to high digital literacy.
+2. Visitors
+> Age range 18-60. Unfamiliar with campus. Moderate smartphone proficiency.
+3. Administrative Staff
+> Age range 25-60. Familiar with campus. Comfortable with technology but require efficient interfaces.
+4. Users with Accessibility Needs
+> Includes color blindness, hearing impairments, and dyslexia.
 
 **Test User Group:**
+The usability testing group consists of:
+- Undergraduate and graduate students (18-30 years old)
+- Visitors aged between 18 and 25 years old
+- Mixed gender representation
+
+Where possible, participants with accessibility considerations will be included to better reflect the intended inclusive user base.
 
 **Similarity to Intended Users:**
+The selected test participants closely match the primary target users (students navigating between SGW and Loyola campuses) in terms of:
+- Age group
+- Academic environment
+- Technical proficiency
+- Frequency of campus navigation
+- Smartphone usage patterns
+
+Although the majority of test participants are students, their behaviors and needs align with those of staff and visitors in terms of route planning, time management, and navigation clarity. Therefore, the usability findings are considered representative and relevant to the broader intended user population.
