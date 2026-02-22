@@ -57,7 +57,7 @@ During install, must check Android SDK, Android Virtual Device (AVD), Android Em
  * Finish and Launch 
  * You can check if ADB sees it by running adb devices in your PowerShell
 4. [Install Maestro](https://docs.maestro.dev/getting-started/installing-maestro) Follow the instructions on the website to download Maestro.
-5. Run E2E tests
+5. To run E2E tests, in the frontend directory,
 run: `maestro test .maestro/flows/`
 
 ## E2E Test Coverage
@@ -69,3 +69,9 @@ run: `maestro test .maestro/flows/`
 
 # Usability Testing
 
+## Usability Testing Options – Pros and Cons
+
+| Option | Pros | Cons |
+|--------|------|------|
+| **Lyssna (Free Version)** | • Provides quantitative data (heatmaps, click maps, response metrics) <br> • Structured and professional test format <br> • Automated data collection and export <br> • Efficient for validating first impressions and navigation clarity <br> • Easy to set up | • Limited to 1 case study on free plan <br> • Limited number of responses <br> • No live interaction or follow-up probing <br> • Limited qualitative depth <br> • Less flexibility once test is launched |
+| **Live Moderated Testing (Live + FigJam)** | • Rich qualitative insights <br> • Ability to ask follow-up questions <br> • Observe hesitation, confusion, and behavior <br> • Flexible task flow <br> • No platform limitations <br> • Stronger depth for academic analysis | • Time-intensive (scheduling + analysis) <br> • Smaller sample size <br> • Requires careful moderation to avoid bias <br> • Manual note-taking and synthesis required |
