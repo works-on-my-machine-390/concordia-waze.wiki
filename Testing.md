@@ -69,9 +69,35 @@ run: `maestro test .maestro/flows/`
 
 # Usability Testing
 
+## Metrics
+
+The following usability metrics will be collected using Lyssna:
+
+1. First Click Accuracy
+> Definition: Percentage of participants who click on the correct area when given a task. <br>Purpose: Validates whether the interface layout clearly guides users towards the intended action. 
+
+2. Click Distribution (Heatmaps)
+> Definition: Visual representation of where users click on a screen. <br>Purpose: Identifies areas of confusion or misleading visual hierarchy.
+
+3. Task Success Rate
+> Definition: Percentage of users who successfully identify the correct action or interface elements. <br> Purpose: Measures overall usability and clarity of task flow.
+
+4. Confidence Rating
+> Definition: Self-reported confidence level after completing a task.<br>Purpose: Evaluates perceived usability.
+
 ## Tools
 
 | Option | Pros | Cons |
 |--------|------|------|
 | **Lyssna (Free Version)** | • Provides quantitative data (heatmaps, click maps, response metrics) <br> • Structured and professional test format <br> • Automated data collection and export <br> • Efficient for validating first impressions and navigation clarity <br> • Easy to set up | • Limited to 1 case study on free plan <br> • Limited number of responses <br> • No live interaction or follow-up probing <br> • Limited qualitative depth <br> • Less flexibility once test is launched <br> • Limited number of team members can access the test |
 | **Live Moderated Testing (Live/Zoom + FigJam)** | • Rich qualitative insights <br> • Ability to ask follow-up questions <br> • Observe hesitation, confusion, and behavior <br> • Flexible task flow <br> • No platform limitations <br> • Stronger depth for academic analysis | • Time-intensive (scheduling + analysis) <br> • Smaller sample size <br> • Requires careful moderation to avoid bias <br> • Manual note-taking and synthesis required |
+
+The team ended up selecting Lyssna as the primary usability testing tool as it is compatible with our static mockups. It also provides us with quantitative data collection and a structured test design. Another reason was that unmoderated testing allows multiple participants to complete the test asynchronously, reducing scheduling complexity.
+
+## User Group Characteristics / Load Characteristics
+
+**Intended End-Users:**
+
+**Test User Group:**
+
+**Similarity to Intended Users:**
