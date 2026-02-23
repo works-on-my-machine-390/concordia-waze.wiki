@@ -29,9 +29,7 @@ We have a total of 345 unit tests in frontend and 192 in backend.
 <img width="946" height="359" alt="Screenshot 2026-02-23 000349" src="https://github.com/user-attachments/assets/750e32c7-ead6-4b84-992c-3eab64d0e18a" />
 
 
-# Acceptance Tes
-<img width="946" height="359" alt="Screenshot 2026-02-23 000349" src="https://github.com/user-attachments/assets/0f552914-6b5f-411b-9802-857b43c3b3a2" />
-ting
+# Acceptance Testing
 Acceptance testing ensures that each implemented feature meets the defined acceptance criteria and satisfies the Product Owner. We create an issue of type acceptance test for each user story. The description includes a link to the user story issue as well as the acceptance criteria. We created a [template](https://github.com/works-on-my-machine-390/concordia-waze/blob/main/.github/ISSUE_TEMPLATE/acceptance-test.md) to simplify its creation. 
 
 ### Sprint 2 Acceptance Summary
