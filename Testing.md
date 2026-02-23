@@ -1,6 +1,22 @@
 # Unit Testing
+The testing tools & frameworks used are Go's built-in testing package and Jest. The backend has comprehensive unit tests covering the application, domain, persistence, and presentation layers. 
+
+**Relevant Units We Test**
+* Utility functions (validators, formatters, calculations)
+* Custom hooks (React)
+* Service methods (API calls - mocked)
+* Business logic functions
+
+**Components that Cannot be Unit Tested**
+
+| Component | Why | Alternative Testing |
+|---|---|---|
+| UI Components (rendering, interactions) | Too dependent on visual output | E2E Tests |
+| Database operations | External dependency | Integration tests with test database |
+| Real API calls | External dependency | Mock dependencies |
 
 # Test Code Coverage
+
 
 # Acceptance Testing
 Acceptance testing ensures that each implemented feature meets the defined acceptance criteria and satisfies the Product Owner. We create an issue of type acceptance test for each user story. The description includes a link to the user story issue as well as the acceptance criteria. We created a [template](https://github.com/works-on-my-machine-390/concordia-waze/blob/main/.github/ISSUE_TEMPLATE/acceptance-test.md) to simplify its creation. 
