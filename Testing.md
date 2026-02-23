@@ -15,10 +15,23 @@ The testing tools & frameworks used are Go's built-in testing package and Jest. 
 | Database operations | External dependency | Integration tests with test database |
 | Real API calls | External dependency | Mock dependencies |
 
+## Sprint 3
+We have a total of 345 unit tests in frontend and 192 in backend. 
+
+<img width="277" height="77" alt="Screenshot 2026-02-22 235955" src="https://github.com/user-attachments/assets/ebe742b3-5405-48cc-91b0-1eb77d6e497f" />
+
+<img width="860" height="74" alt="image" src="https://github.com/user-attachments/assets/18fd0358-3225-4c9a-a797-d7aba120ddfd" />
+
 # Test Code Coverage
 
+## Sprint 3 Coverage 
+<img width="1909" height="399" alt="Screenshot 2026-02-22 235800" src="https://github.com/user-attachments/assets/d759b3d1-5e81-4cb0-a43c-3efe47c999fb" />
+<img width="946" height="359" alt="Screenshot 2026-02-23 000349" src="https://github.com/user-attachments/assets/750e32c7-ead6-4b84-992c-3eab64d0e18a" />
 
-# Acceptance Testing
+
+# Acceptance Tes
+<img width="946" height="359" alt="Screenshot 2026-02-23 000349" src="https://github.com/user-attachments/assets/0f552914-6b5f-411b-9802-857b43c3b3a2" />
+ting
 Acceptance testing ensures that each implemented feature meets the defined acceptance criteria and satisfies the Product Owner. We create an issue of type acceptance test for each user story. The description includes a link to the user story issue as well as the acceptance criteria. We created a [template](https://github.com/works-on-my-machine-390/concordia-waze/blob/main/.github/ISSUE_TEMPLATE/acceptance-test.md) to simplify its creation. 
 
 ### Sprint 2 Acceptance Summary
