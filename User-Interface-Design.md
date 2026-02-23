@@ -145,26 +145,43 @@ Users with dyslexia or other reading challenges are supported through concise wo
 # Mockups
 ## Link to Figma (view only)
 https://www.figma.com/design/MoTFHZUOHbvEBoC7bp7TNq/UI-Design-Sheet?node-id=0-1&t=rhCtRQEDKSGqp1De-1
-## Home Page 
-**Personnas:**
-Sofia (student), Jordan (visitor with visual impairment), Lara (deaf student), Smith (dyslexic staff member), and Andrew (student using a wheelchair) all have access to the home page when opening the app for the first time. 
+## Mockups for Sprint 2
+### Epic 0: Authentication
+**Home Page**   
+Personnas: Sofia (student), Jordan (visitor with visual impairment), Lara (deaf student), Smith (dyslexic staff member), and Andrew (student using a wheelchair) all have access to the home page when opening the app for the first time. 
 
 <img width="556" height="603" alt="Screenshot 2026-02-07 at 2 43 07 PM" src="https://github.com/user-attachments/assets/1a94a58a-04b1-49ab-846b-92f19a43c84e" />
 
-## Sign Up and Sign In 
-**Personnas:**
-Sofia (student), Jordan (visitor with visual impairment),  Lara (deaf student), Smith (dyslexic staff member), and Andrew (student using a wheelchair) all have access to the Sign Up/Sign In pages by selecting the corresponding button on the home page. These pages are also accessible through a dedicated option in the menu (if user decides to sign up/sign in later).
-### Sign Up
+**Sign Up and Sign In**  
+Personnas: Sofia (student), Jordan (visitor with visual impairment),  Lara (deaf student), Smith (dyslexic staff member), and Andrew (student using a wheelchair) all have access to the Sign Up/Sign In pages by selecting the corresponding button on the home page. These pages are also accessible through a dedicated option in the menu (if user decides to sign up/sign in later).
+
 <img width="561" height="603" alt="Screenshot 2026-02-07 at 2 43 43 PM" src="https://github.com/user-attachments/assets/af897829-3501-4cfc-9acc-d9fa1d04f567" />
 
-### Sign In
 <img width="574" height="603" alt="Screenshot 2026-02-07 at 2 43 52 PM" src="https://github.com/user-attachments/assets/83576561-be33-4434-a80c-0b46a6c035c2" />
 
-## Feature 1: Explore the Campus Map
-**Personnas:**
-Sofia (student), Jordan (visitor with visual impairment), Lara (deaf student), Smith (dyslexic staff member), and Andrew (student using a wheelchair) all have access to the campus map after sig up/sign in or after choosing the option to use the app without account.
+### Epic 1: Explore the Campus Map
+Personnas: Sofia (student), Jordan (visitor with visual impairment), Lara (deaf student), Smith (dyslexic staff member), and Andrew (student using a wheelchair) all have access to the campus map after sig up/sign in or after choosing the option to use the app without account.
 
-<img width="1194" height="700" alt="image" src="https://github.com/user-attachments/assets/d74c9b6c-db77-4213-a4e6-59ab175eaa6f" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/d74c9b6c-db77-4213-a4e6-59ab175eaa6f" />
 
-<img width="1121" height="700" alt="image" src="https://github.com/user-attachments/assets/55632669-e86a-472f-afc5-94525c4cc54b" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/55632669-e86a-472f-afc5-94525c4cc54b" />
+
+## Mockups for Sprint 3
+### Part of Epic 2: Outdoor Directions (US 2.1, US 2.2, US 2.5)
+<img width="726" height="610" alt="Screenshot 2026-02-22 at 7 43 51 PM" src="https://github.com/user-attachments/assets/b60f1f02-bd3a-4767-ab0c-c1e0e8337249" />
+
+### Epic 5: Outdoor Points of Interest
+
+<img width="478" height="663" alt="Screenshot 2026-02-22 at 7 20 44 PM" src="https://github.com/user-attachments/assets/1dd17d8d-7381-4d66-8fcf-40b5eea778d7" />
+
+
+## Mockups for Sprint 4
+### Rest of Epic 2: Outdoor Directions (US 2.3, US 2.4, US 2.6)
+<img width="575" height="626" alt="Screenshot 2026-02-22 at 7 58 34 PM" src="https://github.com/user-attachments/assets/8e22fddf-af20-41ea-980a-273d88071306" />
+
+
+### Epic 4: Indoor Directions
+<img width="673" height="356" alt="Screenshot 2026-02-22 at 7 55 44 PM" src="https://github.com/user-attachments/assets/a6b1e7db-dc59-4e6e-8b9c-877e4294e383" />
+<img width="673" height="407" alt="Screenshot 2026-02-22 at 7 56 00 PM" src="https://github.com/user-attachments/assets/4d4ad391-9cc0-4d53-a680-7441501d583f" />
+
 
