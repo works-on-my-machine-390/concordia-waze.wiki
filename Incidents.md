@@ -1,6 +1,6 @@
 > What? Incidents? In a school project?
 
-Yes, because almost inevitably, we wrote bad code that screwed us over.
+Yes, because almost inevitably, we wrote bad code that screwed us over *a bit too hard*.
 
 # Google API Overuse - February 24th
 
