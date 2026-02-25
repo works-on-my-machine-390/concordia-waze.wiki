@@ -11,6 +11,7 @@ The combination of two faulty code changes made a basic frontend flow (opening t
 ## How the issue was discovered and investigated
 - On February 24th, @catalexandre posted the Free trial credit usage on our team Discord server.
 <img width="507" height="272" alt="image" src="https://github.com/user-attachments/assets/b038dda7-ce8d-47fd-a704-23c0efc53ca1" />
+
 - 3 members, @eplxy, @VictorBruson, @catalexandre began investigating at 3:13 pm, and found the root cause by 4:22pm.
 - The issue was investigated by using Google Cloud Console's billing and usage dashboards to find the culprit SKU, then checking what parts of our source code triggered them. Tests were checked in the process (as it was thought that the high volume of requests was due to automated tests, however no evidence was found that the tests were making real Google API calls).
 
