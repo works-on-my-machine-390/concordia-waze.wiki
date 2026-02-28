@@ -183,5 +183,10 @@ Personnas: Sofia (student), Jordan (visitor with visual impairment), Lara (deaf 
 ### Epic 4: Indoor Directions
 <img width="673" height="356" alt="Screenshot 2026-02-22 at 7 55 44 PM" src="https://github.com/user-attachments/assets/a6b1e7db-dc59-4e6e-8b9c-877e4294e383" />
 <img width="673" height="407" alt="Screenshot 2026-02-22 at 7 56 00 PM" src="https://github.com/user-attachments/assets/4d4ad391-9cc0-4d53-a680-7441501d583f" />
+<img width="940" height="586" alt="image" src="https://github.com/user-attachments/assets/97bc9ffb-e2ba-4e46-bb48-c9c0ee201e1a" />
+
+
+
+
 
 
