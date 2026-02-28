@@ -177,12 +177,12 @@ Personnas: Sofia (student), Jordan (visitor with visual impairment), Lara (deaf 
 
 ## Mockups for Sprint 4
 ### Rest of Epic 2: Outdoor Directions (US 2.3, US 2.4, US 2.6)
-<img width="575" height="626" alt="Screenshot 2026-02-22 at 7 58 34 PM" src="https://github.com/user-attachments/assets/8e22fddf-af20-41ea-980a-273d88071306" />
+<img width="630" height="684" alt="image" src="https://github.com/user-attachments/assets/20441424-f5da-4b8e-b557-b8a3ef2b3c60" />
 
 
 ### Epic 4: Indoor Directions
-<img width="673" height="356" alt="Screenshot 2026-02-22 at 7 55 44 PM" src="https://github.com/user-attachments/assets/a6b1e7db-dc59-4e6e-8b9c-877e4294e383" />
-<img width="673" height="407" alt="Screenshot 2026-02-22 at 7 56 00 PM" src="https://github.com/user-attachments/assets/4d4ad391-9cc0-4d53-a680-7441501d583f" />
+<img width="1034" height="545" alt="image" src="https://github.com/user-attachments/assets/ec39372e-6c65-46eb-8d5e-e1dbccb0da15" />
+<img width="1018" height="680" alt="image" src="https://github.com/user-attachments/assets/dc8f8ce0-a582-496e-bea4-976c2a940d02" />
 <img width="940" height="586" alt="image" src="https://github.com/user-attachments/assets/97bc9ffb-e2ba-4e46-bb48-c9c0ee201e1a" />
 
 
