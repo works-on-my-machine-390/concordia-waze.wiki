@@ -26,7 +26,7 @@ Despite the challenges, this sprint provided important lessons. We recognized th
 ### Burndown Chart
 <img width="1440" height="864" alt="Sprint3_burndown" src="https://github.com/user-attachments/assets/2f62f2db-7bfa-4dbc-a031-9803204ff430" />
 
-### Sprint 3 Retrospective
+## Sprint 3 Retrospective
 The following practices and improvement suggestions are generated from the team members in our [GitHub Discussions](https://github.com/works-on-my-machine-390/concordia-waze/discussions/132).
 
 **What we should keep doing**
