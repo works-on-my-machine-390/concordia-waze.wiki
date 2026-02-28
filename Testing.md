@@ -153,3 +153,108 @@ The selected test participants closely match the primary target users (students 
 - Smartphone usage patterns
 
 Although the majority of test participants are students, their behaviors and needs align with those of staff and visitors in terms of route planning, time management, and navigation clarity. Therefore, the usability findings are considered representative and relevant to the broader intended user population.
+
+# Regression Testing
+Regression testing ensures that existing functionality continues to work correctly after code changes, such as new features, bug fixes, or refactoring. It involves retesting previously implemented features to confirm that recent updates have not introduced new issues or broken existing behavior.
+
+## Testing results - Bottom sheet update ([#230](https://github.com/works-on-my-machine-390/concordia-waze/pull/230))
+### 1. Logged In – Location Enabled
+All features below were tested and behaved as expected:
+
+**Map Interaction**
+* Locate the user on the map.
+* Switch between campus maps (SGW and LOY).
+* Display building polygons on both campuses.
+* Select a building directly from the map (click on polygon).
+  * Polygon is highlighted.
+  * Building bottom sheet appears.
+
+**Building Search**
+* Search for buildings.
+* Search for a building on SGW while LOY is selected on the map, and vice versa.
+* Select a building from the search results.
+  * Map navigates to the selected building.
+  * Building polygon is highlighted.
+  * Bottom sheet appears.
+
+**Navigation**
+* Navigate to a building (when the user is and is not currently located inside a Concordia building).
+* Navigation options appear when the Directions icon is selected.
+* User can select a custom start and end location.
+
+**Search History**
+* View recent search history.
+* Select a building from recent searches and navigate to it.
+* Clear search history.
+
+**Points of Interest (POIs)**
+* Search for POIs.
+* Filter results by distance and relevance.
+
+**Map Settings**
+* Toggle Show Shuttle Stops.
+* Toggle Show Building Polygons.
+
+**Directory**
+* Search for a building in the directory.
+* Select a building and navigate to it.
+
+### 2. Logged Out – Location Enabled
+Results are the same as Logged In – Location Enabled.
+
+### 3. Logged In – Location Disabled
+All features below were tested and behaved as expected:
+
+**Map Interaction**
+* Attempt to locate user on the map: No action occurs (expected behavior when location is disabled).
+* Switch between campus maps (SGW and LOY).
+* Display building polygons on both campuses.
+* Select a building directly from the map (click on polygon).
+  * Polygon is highlighted.
+  * Building bottom sheet appears.
+
+**Building Search**
+* Search for buildings.
+* Search for a building on SGW while LOY is selected on the map, and vice versa.
+* Select a building from the search results.
+  * Map navigates to the selected building.
+  * Building polygon is highlighted.
+  * Bottom sheet appears.
+
+**Navigation**
+* Navigation options appear when the Directions icon is selected.
+* User must manually select a starting location since location is disabled.
+
+**Search History**
+* View recent search history.
+* Select a building from recent searches and navigate to it.
+* Clear search history.
+
+**Points of Interest (POIs)**
+* Search for POIs.
+* Filter results by distance and relevance.
+  * Distances are not displayed when location is disabled.
+
+**Map Settings**
+* Toggle Show Shuttle Stops.
+* Toggle Show Building Polygons.
+
+**Directory**
+* Search for a building in the directory.
+* Navigate to the selected building.
+  * User must manually select a starting location.
+
+### 4. Logged Out – Location Disabled
+Results are the same as Logged In – Location Enabled.
+
+## Issues/Bugs Identified
+### 1. Directory Navigation Issue (resolved in [#230](https://github.com/works-on-my-machine-390/concordia-waze/pull/230))
+When selecting a building from the Directory:
+* The bottom sheet appears, but the map does not navigate to the building location if the user is currently viewing the other campus.
+* If the user closes the bottom sheet, returns to the directory, and selects the same building again, the bottom sheet does not reappear.
+
+### 2. Polygon Highlighting Issue ([#234](https://github.com/works-on-my-machine-390/concordia-waze/issues/234))
+When searching for and selecting Hingston Hall, Wing HB (HB), the building polygon does not highlight in blue like other buildings.
+Instead, it changes to a different shade of pink.
+
+
