@@ -165,6 +165,14 @@ The selected test participants closely match the primary target users (students 
 
 Although the majority of test participants are students, their behaviors and needs align with those of staff and visitors in terms of route planning, time management, and navigation clarity. Therefore, the usability findings are considered representative and relevant to the broader intended user population.
 
+## Pilot Test
+
+During Sprint 4, a [pilot test](https://app.lyssna.com/do/lvzjckxkscg3/juxwlm) of the usability study was conducted with members of the project team to identify any confusing elements or missing components in the test design. In addition, a small number of potential users were asked to complete the test and provide feedback on its clarity and usability. Based on the feedback received from both the team and the recruited participants, several modifications were made to improve the quality of the test. The images used in the tasks were resized to ensure proper display and compatibility with mobile devices. The order of the questions was also adjusted to create a more coherent and logical flow throughout the test. Finally, additional questions were introduced to capture insights that were identified as relevant during the pilot phase.
+
+## Test Results (Sprint 5)
+
+## Analysis and actions (Sprint 6)
+
 # Regression Testing
 Regression testing ensures that existing functionality continues to work correctly after code changes, such as new features, bug fixes, or refactoring. It involves retesting previously implemented features to confirm that recent updates have not introduced new issues or broken existing behavior.
 
