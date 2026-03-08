@@ -21,7 +21,7 @@ Despite the challenges, this sprint provided important lessons. We recognized th
 | US-5.3 | Search for locations | 5 | **DONE**|
 
 ### Project Velocity
-28 USPs were completed and 20 USPs were pushed to the next sprint.
+44 USPs were completed and 5 USPs were pushed to the next sprint.
 
 ### Burndown Chart
 <img width="1440" height="864" alt="Sprint3_burndown" src="https://github.com/user-attachments/assets/2f62f2db-7bfa-4dbc-a031-9803204ff430" />
