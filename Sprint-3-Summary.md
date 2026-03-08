@@ -13,7 +13,7 @@ Despite the challenges, this sprint provided important lessons. We recognized th
 | US-2.1 | Select Start and Destination Buildings | 2 | **DONE** |
 | US-2.2 | Use Current Location as Starting Point | 5 | **DONE**|
 | US-2.3 | Display Outdoor Routes on the Map | 5 | **PUSHED TO SPRINT 4**|
-| US-2.4 | Navigate between SGW and Loyola Campuses | 3 | **REMOVED**|
+| US-2.4 | Navigate between SGW and Loyola Campuses | 3 | **DONE**|
 | US-2.5 | Choose Transportation Mode (Walk, Car, Transit) | 5 | **DONE**|
 | US-2.6 | Navigate Using Concordia Shuttle Service | 8 | **DONE**|
 | US-5.1 | Locate nearest outdoor points of interest | 8 | **DONE**|
