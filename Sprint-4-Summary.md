@@ -26,9 +26,11 @@ Overall, this sprint represented a significant milestone in the development of t
 The following practices and improvement suggestions are generated from the team members in our [GitHub Discussions](https://github.com/works-on-my-machine-390/concordia-waze/discussions/210).
 
 **What we should keep doing**
+
 This sprint showed clear improvements in team organization and communication, particularly between the frontend and backend teams. The workflow between tasks felt smoother, and better coordination helped reduce some of the delays that had occurred in previous sprints. We should continue maintaining this level of communication when working on features that require integration across multiple parts of the system. The improved task flow also contributed to a more predictable development pace, which helped the team stay aligned throughout the sprint.
 
 **What we should start doing**
+
 One improvement the team should begin implementing is the use of a structured sprint planning tool to better track tasks, deadlines, and dependencies. A script was created to automatically collect issues and generate a sprint plan with assigned tasks, deadlines, and dependencies. This approach should be adopted for future sprints to give the team clearer visibility into the development timeline and reduce uncertainty around task sequencing.
 
 We should also start ensuring greater participation in pull request reviews. Currently, a smaller subset of team members is responsible for most reviews. Introducing a minimum number of PR reviews per team member would help distribute the workload more evenly while also ensuring everyone stays familiar with the codebase.
@@ -36,12 +38,15 @@ We should also start ensuring greater participation in pull request reviews. Cur
 Another practice to introduce is scheduled backend refactoring when necessary. As the backend grows and more files and domain objects are introduced, navigating the codebase becomes more difficult. Periodically planning small refactoring efforts will help maintain code readability and organization.
 
 **What we should stop doing**
+
 We should stop relying on a small number of team members to perform most of the code reviews. This creates unnecessary bottlenecks and increases the workload on those individuals. Encouraging broader participation will ensure that reviews happen more quickly and that the entire team stays engaged with the development process.
 
 We should also avoid letting the codebase structure become difficult to navigate before addressing it. Allowing complexity to accumulate without occasional cleanup can slow down development later.
 
 **What we should do more of**
+
 The team should continue improving communication between frontend and backend developers, as this had a noticeable positive impact during this sprint. Regular updates and early clarification of dependencies can significantly reduce delays and improve development efficiency. We should also do more to ensure visibility into task progress and dependencies, so team members can better understand how their work fits into the broader sprint plan.
 
 **What we should do less of**
+
 We should reduce situations where only a few people are responsible for important collaborative tasks, such as reviewing pull requests or coordinating certain parts of development. Distributing responsibilities more evenly across the team will improve collaboration and reduce delays in approvals.
