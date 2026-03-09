@@ -17,7 +17,7 @@ Overall, this sprint represented a significant milestone in the development of t
 | US-4.6 | Navigate Between | 5 | **PUSHED TO SPRINT 5**|
 
 ### Project Velocity
-45 USPs were completed and 0 USPs were pushed to the next sprint.
+45 USPs were completed and 5 USPs were pushed to the next sprint.
 
 ### Burndown Chart
 
