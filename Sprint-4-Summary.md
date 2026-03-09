@@ -1,10 +1,10 @@
 This sprint focused on implementing indoor navigation functionality for the Concordia Waze application. The team worked on several user stories related to navigating inside buildings and integrating indoor routing with the existing map features. These included locating rooms on indoor floor maps (US 4.1), generating the shortest indoor paths (US 4.2), providing accessible indoor routes (US 4.3), highlighting indoor points of interest (US 4.4), navigating between floors (US 4.5), and navigating between buildings and campuses both indoors and outdoors (US 4.6). Many of these stories were categorized as extra-large (XL) due to their high complexity, integration requirements, and the uncertainty involved in indoor routing and map data.
 
-During this sprint, the team successfully completed all planned tasks for the selected user stories. The implementation allows users to locate rooms on indoor floor maps, visualize indoor points of interest, and generate routes within buildings. The system now supports navigation between floors and provides accessible routing options, ensuring that paths can accommodate different accessibility needs. In addition, the navigation functionality was extended to support transitions between indoor and outdoor environments, enabling users to move between buildings and campuses more seamlessly.
+During this sprint, the team successfully completed the tasks associated with US 4.1, US 4.2, US 4.3, US 4.4, and US 4.5. These implementations allow users to locate rooms on indoor floor maps, visualize indoor points of interest, and generate routes within buildings. The system now supports navigation between floors and provides accessible routing options, ensuring that paths can accommodate different accessibility needs. However, US 4.6 (Navigate Between Buildings and Campuses Indoors and Outdoors) was not fully completed during this sprint. The remaining work on this story was delayed due to issues with the quality of some submitted tasks, which required additional revisions and slowed overall progress. As a result, time that had been allocated for integration and completion of this story was instead spent addressing these issues.
 
 An important improvement this sprint was the introduction of task deadlines, which had been suggested during the previous retrospective. Establishing deadlines helped the team better manage dependencies and improved the overall organization of work throughout the sprint. Communication between frontend and backend teams also improved, which contributed to smoother integration of the different components required for indoor navigation.
 
-Overall, this sprint represented a significant milestone in the development of the application. By completing all planned tasks related to indoor navigation, the team established the core infrastructure required for complex routing within buildings and across campuses, bringing the project closer to a fully functional navigation experience for Concordia users.
+Overall, this sprint represented a significant milestone in the development of the application. While US 4.6 remains incomplete, the team successfully implemented the majority of the indoor navigation infrastructure, including room localization, indoor routing, accessibility-aware paths, and floor navigation. These features establish the foundation required for fully integrated indoor-outdoor navigation across Concordia campuses in upcoming sprints. 
 
 ### User Story Tracking Table
 | Story ID| Title | Planned USP | Status |
@@ -14,7 +14,7 @@ Overall, this sprint represented a significant milestone in the development of t
 | US-4.3 | Provide Accessible Indoor Routes | 8 | **DONE**|
 | US-4.4 | Highlight Indoor Points of Interest | 5 | **DONE**|
 | US-4.5 | Navigate Between Floors | 8 | **DONE**|
-| US-4.6 | Navigate Between | 5 | **DONE**|
+| US-4.6 | Navigate Between | 5 | **PUSHED TO SPRINT 5**|
 
 ### Project Velocity
 45 USPs were completed and 0 USPs were pushed to the next sprint.
