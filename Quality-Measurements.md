@@ -9,3 +9,17 @@
 | Maintainability        | 20 Code Smells |
 | Technical Debt         | 2h29min  |
 <img width="709" height="509" alt="Screenshot 2026-02-23 054452" src="https://github.com/user-attachments/assets/fe39337b-223b-412c-8b60-d9ff7595c31a" />
+
+## Sprint 4
+
+| Metrics                | Value     |
+|------------------------|----------|
+| Size                   | 15,204   |
+| Duplication            | 1.2%     |
+| Cyclomatic Complexity  | 2297     |
+| Security Rating        | A        |
+| Maintainability        | 0 Code Smells |
+| Technical Debt         | 0 |
+| Accepted Issues        | 2 |
+
+<img width="1423" height="882" alt="image" src="https://github.com/user-attachments/assets/51d85f0e-b003-4e36-a9c6-21b40362b1a9" />
