@@ -20,15 +20,7 @@ Overall, this sprint represented a significant milestone in the development of t
 45 USPs were completed and 5 USPs were pushed to the next sprint.
 
 ### Burndown Chart
-
-### Design patterns
-The first design pattern worthy of discussion is the facade pattern implemented as the "DirectionsService" which acts as a facade over three independent subsystems that the caller never interacts with directly. When a shuttle route is requested, the facade coordinates these subsystems in sequence: it calculates which campus the user is nearest to via haversine distance, fetches two walkings legs from the Google Directions API (User -> shuttle stop -> next shuttle stop -> destination), queries the shuttle schedule repository for the next available departure after the user could walk to the stop in an appropriate amount of time and it stitches everything together. The handler calls one method and the facade handles everything to send back just one object.
-
-As the requirements evolved, this design pattern allowed us to keep the same function signature throughout and only modify the way the facade orchestrates the different subsystems it calls.
-
-<img width="1324" height="782" alt="image" src="https://github.com/user-attachments/assets/46baadf6-b515-4a64-b279-cd62acf30b55" />
-
-Furthermore, the "PlacesClient" interface serves as a proxy to the Google-Places API because it controls and mediates access to the external service, hides implementation complexity (The HTTP calls and JSON parsing), enables caching to avoid redundant API calls and makes the system testable by allowing fake implementations to stand in the place of the real service that calls the places API. 
+<img width="2560" height="1303" alt="sprint-4-burndown" src="https://github.com/user-attachments/assets/dbce1571-3ba1-4b74-8079-245d80d7151c" />
 
 ## Sprint 4 Retrospective
 The following practices and improvement suggestions are generated from the team members in our [GitHub Discussions](https://github.com/works-on-my-machine-390/concordia-waze/discussions/210).
