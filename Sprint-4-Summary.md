@@ -50,3 +50,5 @@ The team should continue improving communication between frontend and backend de
 **What we should do less of**
 
 We should reduce situations where only a few people are responsible for important collaborative tasks, such as reviewing pull requests or coordinating certain parts of development. Distributing responsibilities more evenly across the team will improve collaboration and reduce delays in approvals.
+
+### Design patterns
