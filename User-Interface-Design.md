@@ -185,7 +185,13 @@ Personnas: Sofia (student), Jordan (visitor with visual impairment), Lara (deaf 
 <img width="1018" height="680" alt="image" src="https://github.com/user-attachments/assets/dc8f8ce0-a582-496e-bea4-976c2a940d02" />
 <img width="940" height="586" alt="image" src="https://github.com/user-attachments/assets/97bc9ffb-e2ba-4e46-bb48-c9c0ee201e1a" />
 
+## Mockups for Sprint 5
 
+### Epic 3: Directions to Next Class
+
+<img width="1080" height="812" alt="image" src="https://github.com/user-attachments/assets/0ebc95a6-9798-480f-883b-1dcf15647e95" />
+<img width="1080" height="647" alt="image" src="https://github.com/user-attachments/assets/29906e45-30d3-4347-8a50-b1f531bfb99d" />
+<img width="1080" height="968" alt="image" src="https://github.com/user-attachments/assets/2fae9490-5540-4c83-8e80-b530194f6496" />
 
 
 
