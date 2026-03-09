@@ -45,4 +45,4 @@ Issue: https://github.com/works-on-my-machine-390/concordia-waze/issues/220
 
 The rate limiter is implemented as middleware and applies an IP-based limit to requests hitting these endpoints. When the limit is exceeded, the API returns `429 Too Many Requests`.
 
-This serves as a safeguard to prevent similar regressions from causing large spikes in external API usage again.
+This was added so that similar regressions would be less likely to cause large spikes in external API usage again.
