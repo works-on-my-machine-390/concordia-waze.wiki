@@ -24,7 +24,7 @@ Despite the challenges, this sprint provided important lessons. We recognized th
 44 USPs were completed and 5 USPs were pushed to the next sprint.
 
 ### Burndown Chart
-<img width="1440" height="864" alt="Sprint3_burndown" src="https://github.com/user-attachments/assets/2f62f2db-7bfa-4dbc-a031-9803204ff430" />
+<img width="2560" height="1303" alt="sprint-3-burndown" src="https://github.com/user-attachments/assets/1f505434-3cbc-49a3-92b8-66c7234713fd" />
 
 ## Sprint 3 Retrospective
 The following practices and improvement suggestions are generated from the team members in our [GitHub Discussions](https://github.com/works-on-my-machine-390/concordia-waze/discussions/132).
