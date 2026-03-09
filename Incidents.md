@@ -35,3 +35,14 @@ The spike occurred on the 19th, which was when the frontend change was merged to
 Two bug fixes to be made immediately (one was already being taken care of, coincidentally)
 - [ ] Frontend: https://github.com/works-on-my-machine-390/concordia-waze/issues/218
 - [ ] Backend: https://github.com/works-on-my-machine-390/concordia-waze/issues/219
+
+### Additional mitigation (Rate limiting)
+
+As an additional safeguard, a backend rate limiter was implemented to prevent excessive calls to endpoints that trigger external APIs (such as Google Places).
+
+PR: https://github.com/works-on-my-machine-390/concordia-waze/pull/232  
+Issue: https://github.com/works-on-my-machine-390/concordia-waze/issues/220
+
+The rate limiter is implemented as middleware and applies an IP-based limit to requests hitting these endpoints. When the limit is exceeded, the API returns `429 Too Many Requests`.
+
+This serves as a safeguard to prevent similar regressions from causing large spikes in external API usage again.
