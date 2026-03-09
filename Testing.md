@@ -22,11 +22,26 @@ We have a total of 345 unit tests in frontend and 192 in backend.
 
 <img width="860" height="74" alt="image" src="https://github.com/user-attachments/assets/18fd0358-3225-4c9a-a797-d7aba120ddfd" />
 
+## Sprint 4
+We have a total of 779 unit tests in frontend and 332 in backend.
+
+<img width="329" height="113" alt="image" src="https://github.com/user-attachments/assets/8d07a7ef-7f9e-4e0a-a825-224adbf15169" />
+
+<img width="990" height="88" alt="image" src="https://github.com/user-attachments/assets/b5d6011e-58cf-4b8d-89f9-6cc1422be10a" />
+
+
 # Test Code Coverage
+
+> try right click + opening images in new tab if GitHub wiki shows them as compressed)
 
 ## Sprint 3 Coverage 
 <img width="1909" height="399" alt="Screenshot 2026-02-22 235800" src="https://github.com/user-attachments/assets/d759b3d1-5e81-4cb0-a43c-3efe47c999fb" />
 <img width="946" height="359" alt="Screenshot 2026-02-23 000349" src="https://github.com/user-attachments/assets/750e32c7-ead6-4b84-992c-3eab64d0e18a" />
+
+## Sprint 4 Coverage
+<img width="2560" height="1272" alt="image" src="https://github.com/user-attachments/assets/d0cb2902-8bd0-48dd-9b80-ec3205dc4a35" />
+<img width="1222" height="334" alt="image" src="https://github.com/user-attachments/assets/7434cbf6-e2ff-46eb-95a5-8af7840b0504" />
+
 
 
 # Acceptance Testing
