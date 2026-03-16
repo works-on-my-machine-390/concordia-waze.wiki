@@ -138,19 +138,22 @@ Writing an E2E test for User Story 1.4 was not possible, since the user’s curr
 
 ## Metrics
 
-The following usability metrics will be collected using Firebase Analytics and UXCam:
+The following usability metrics will be collected using Firebase Analytics and LogRocket:
 
-1. Gesture Analysis
-> Definition: UXCam tracks gestures such as taps, swipes, scroll behavior. <br>Purpose: This can reveal whether users struggle with certain interface interactions 
+1. **User Interaction Events**
+> Definition: Firebase Analytics tracks custom events triggered by user interactions (task_completed, screen_view, shuttle_schedule_viewed, accessibility_toggled, indoor_navigation_started). <br>Purpose: Allows quantification of user engagement and identification of interaction patterns with key app features.
 
-2. Touch Heatmaps
-> Definition: Visual representation of where users click on a screen. <br>Purpose: This helps identify unclear buttons, misleading interface elements, unused interface areas.
+2. **Session Duration & User Flow**
+> Definition: Firebase Analytics and LogRocket track session length and the sequence of screens/features users visit. <br>Purpose: Reveals how users navigate the app, identifies drop-off points, and shows the typical user journey through the application.
 
-3. Task Completion Rate
-> Definition: Firebase events can determine whether users successfully complete a task sequence. <br> Purpose: Measures overall usability.
+3. **Task Completion Rate**
+> Definition: Custom Firebase events can determine whether users successfully complete intended task sequences. <br>Purpose: Measures overall usability and identifies if critical features are discoverable and functional.
 
-4. Task Completion Time
-> Definition: Timestamps associated with events allow calculation of the time required for users to complete tasks. <br>Purpose: This helps identify tasks that require excessive time due to interface complexity.
+4. **Task Completion Time**
+> Definition: Session recordings from LogRocket allow calculation of the time required for users to complete tasks. <br>Purpose: Identifies tasks that require excessive time due to interface complexity or unclear UX patterns.
+
+5. **Error Tracking & Crashes**
+> Definition: LogRocket and Firebase capture application errors, crashes, and console warnings during user sessions. <br>Purpose: Helps identify technical issues that negatively impact usability and user experience.
 
 ## Tools
 
@@ -158,9 +161,23 @@ The following usability metrics will be collected using Firebase Analytics and U
 |--------|------|------|
 | **Lyssna (Free Version)** | • Provides quantitative data (heatmaps, click maps, response metrics) <br> • Structured and professional test format <br> • Automated data collection and export <br> • Efficient for validating first impressions and navigation clarity <br> • Easy to set up | • Limited to 1 case study on free plan <br> • Limited number of responses <br> • No live interaction or follow-up probing <br> • Limited qualitative depth <br> • Less flexibility once test is launched <br> • Limited number of team members can access the test |
 | **Live Moderated Testing (Live/Zoom + FigJam)** | • Rich qualitative insights <br> • Ability to ask follow-up questions <br> • Observe hesitation, confusion, and behavior <br> • Flexible task flow <br> • No platform limitations <br> • Stronger depth for academic analysis | • Time-intensive (scheduling + analysis) <br> • Smaller sample size <br> • Requires careful moderation to avoid bias <br> • Manual note-taking and synthesis required |
-| **Deployed Mobile Application (Expo + Expo Go + Firebase Analytics + UXCam)** | • Allow participants to interact with fully functional mobile app <br> • Supports asynchronous remote testing <br> • Enables collection of real interaction metrics <br> • Free deployment | • Requires participants to install Expo Go <br> • Additional implementation effort to instrument analytics and event logging <br> • Harder to control the testing environment |
+| **Maze** | • Fast, unmoderated remote testing at scale <br> • Seamless integration with Figma <br> • Auto-generated reports with heatmaps, success rates, and misclick tracking <br> • Mixed methods approach (quantitative tasks + qualitative surveys) <br> • No-code setup, easy to use for non-technical stakeholders | • Limited moderated testing capabilities <br> • Complex user flows and branching logic harder to implement <br> • Requires mockups to be clickable, which ours are not <br> • Browser-dependent, potential tech issues with participants <br> • Better for prototype/design validation than production apps |
+| **Microsoft Clarity** | • Completely free with unlimited sessions and heatmaps <br> • Session recording provides detailed playback of user interactions <br> • Easy setup with simple JavaScript snippet <br> • Real-time heatmaps and insights dashboard <br> • No traffic limits or sampling | • Limited advanced analytics and custom event tracking <br> • Limited survey and feedback collection features <br> • Not purpose-built for mobile app analytics |
+| **Deployed Mobile Application (Expo + Expo Go + Firebase Analytics + LogRocket)** | • Participants interact with fully functional mobile app in real environment <br> • Supports asynchronous remote testing at scale <br> • Comprehensive interaction metrics via Firebase Analytics <br> • Real-time error and session tracking via LogRocket <br> • Captures authentic user behavior and environmental conditions <br> • Free deployment and hosting options <br> • Better represents real-world usage patterns | • Requires participants to install the APK file (additional friction) <br> • Significant implementation effort to instrument analytics and event logging <br> • Harder to control testing environment and conditions <br> • Requires ongoing app maintenance and monitoring <br> • Less structured feedback mechanism compared to moderated testing <br> • Depends on participant willingness to engage independently |
 
-The team ended up selecting Deployed Mobile Application as the primary usability testing option as it was strongly recommended by the professor and it allows us to truly test the usability of our app. This approach evaluates usability using actual system behavior rather than static screens. By deploying and instrumenting it with analytics tools, participants can complete the usability test independently and asynchronously, while we collect detailed information about how users navigate and interact with the system. 
+The team selected **Deployed Mobile Application with Firebase Analytics and LogRocket** as the primary usability testing approach. This decision was made to address the professor's feedback that the initial Lyssna-based test did not meet project requirements.
+
+This approach offers several key advantages:
+
+1. **Authentic Interaction Testing:** Rather than evaluating usability on static prototypes or wireframes, the deployed app allows us to test actual system behavior and real user interactions with a fully functional mobile application.
+
+2. **Comprehensive Metrics:** Firebase Analytics and LogRocket provide rich, quantitative data on user flows, interaction patterns, errors, and performance—data that is difficult to obtain through traditional moderated or survey-based testing methods.
+
+3. **Independent Participation:** Asynchronous testing allows participants to complete the usability test on their own schedule and devices, reducing scheduling friction while capturing behavior in more naturalistic conditions.
+
+4. **Iterative Insights:** Real-time analytics dashboards enable the team to identify usability issues quickly and iterate on the product based on evidence of how actual users interact with the application.
+
+We will also be sharing the results from the usability test conducted on Lyssna as we find them to be pertinent to our improvements. 
 
 ## User Group Characteristics / Load Characteristics
 
