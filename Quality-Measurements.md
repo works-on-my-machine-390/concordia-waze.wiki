@@ -23,3 +23,16 @@
 | Accepted Issues        | 2 |
 
 <img width="1423" height="882" alt="image" src="https://github.com/user-attachments/assets/51d85f0e-b003-4e36-a9c6-21b40362b1a9" />
+
+## Sprint 5
+
+| Metrics                | Value     |
+|------------------------|----------|
+| Size                   | 19,522   |
+| Duplication            | 0.9%     |
+| Cyclomatic Complexity  | 3,020    |
+| Security Rating        | A        |
+| Maintainability        | 0 Code Smells |
+| Technical Debt         | 0 |
+| Accepted Issues        | 2 |
+<img width="1178" height="706" alt="image" src="https://github.com/user-attachments/assets/175c7c96-11af-4436-ad85-a3a4846ff744" />
