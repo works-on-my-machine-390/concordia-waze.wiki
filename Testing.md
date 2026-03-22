@@ -80,6 +80,15 @@ The partially accepted test was reviewed this sprint and is now fully accepted a
 - Partially Accepted: 1
 - Rejected: 0
 
+### Sprint 5 Acceptance Summary
+
+[Acceptance Test Issues](https://github.com/works-on-my-machine-390/concordia-waze/issues?q=is%3Aissue%20state%3Aopen%20type%3A%22Acceptance%20Testing%22%20milestone%3Asprint-5)
+
+- Total Acceptance Tests: TBD
+- Fully Accepted: TBD
+- Partially Accepted: TBD
+- Rejected: TBD
+
 # E2E Tests
 End-to-End (E2E) testing validates the complete application flow from the user's perspective. These tests simulate real user interactions. We screen record the tests and include them in our acceptance tests as comments to demonstrate to the Product Owner that they do in fact work. 
 
