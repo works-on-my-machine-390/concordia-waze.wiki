@@ -17,7 +17,7 @@ Overall, Sprint 5 resulted in the completion of several major user stories and m
 | US-3.6 | Favorite Locations | TBD | **DONE** |
 
 ### Burndown Chart
-<img width="2560" height="1303" alt="image" src="https://github.com/user-attachments/assets/d75186ee-5bb7-4ca9-9dcc-cfce632e9539" />
+<img width="2560" height="1303" alt="image" src="https://github.com/user-attachments/assets/be56821c-ba6b-40c8-aa15-67577673b3d4" />
 
 # Sprint 5 Retrospective
 
