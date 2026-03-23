@@ -16,6 +16,9 @@ Overall, Sprint 5 resulted in the completion of several major user stories and m
 | US-3.5 | View Directions to Next Class | TBD | **PARTIALLY COMPLETED / PUSHED TO SPRINT 6** |
 | US-3.6 | Favorite Locations | TBD | **DONE** |
 
+### Burndown Chart
+<img width="2560" height="1303" alt="image" src="https://github.com/user-attachments/assets/d75186ee-5bb7-4ca9-9dcc-cfce632e9539" />
+
 # Sprint 5 Retrospective
 
 The following practices and improvement suggestions are generated from the team members in our [GitHub Discussions](https://github.com/works-on-my-machine-390/concordia-waze/discussions/301).
