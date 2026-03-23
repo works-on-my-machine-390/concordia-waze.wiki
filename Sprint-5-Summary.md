@@ -6,6 +6,15 @@ During this sprint, the team also faced several challenges that affected the ove
 
 Overall, Sprint 5 resulted in the completion of several major user stories and made significant progress toward the remaining planned work. While not everything was fully completed during this sprint, the work that was done helped get the project ready for the final sprint, which will focus on the last bits of implementation work, usability testing, and making final refinements before closing the project.
 
+### User Story Tracking Table
+| Story ID | Title | Planned USP | Status |
+| -------- | ----- | ----------- | ------ |
+| US-3.1 | Add Course Schedule Locally | TBD | **DONE** |
+| US-3.2 | Add Course Schedule to Account | TBD | **DONE** |
+| US-3.3 | Manage Schedule | TBD | **PARTIALLY COMPLETED / PUSHED TO SPRINT 6** |
+| US-3.4 | Sync Calendar | TBD | **DONE** |
+| US-3.5 | View Directions to Next Class | TBD | **PARTIALLY COMPLETED / PUSHED TO SPRINT 6** |
+| US-3.6 | Favorite Locations | TBD | **DONE** |
 
 # Sprint 5 Retrospective
 
