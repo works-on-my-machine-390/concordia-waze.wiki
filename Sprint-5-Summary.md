@@ -9,15 +9,15 @@ Overall, Sprint 5 resulted in the completion of several major user stories and m
 ### User Story Tracking Table
 | Story ID | Title | Planned USP | Status |
 | -------- | ----- | ----------- | ------ |
-| US-3.1 | Add Course Schedule Locally | 7 | **DONE** |
-| US-3.2 | Add Course Schedule to Account | 6 | **DONE** |
-| US-3.3 | Manage Schedule | 10 | **PARTIALLY COMPLETED / PUSHED TO SPRINT 6** |
-| US-3.4 | Sync Calendar | 30 | **DONE** |
-| US-3.5 | View Directions to Next Class | 13 | **PARTIALLY COMPLETED / PUSHED TO SPRINT 6** |
-| US-3.6 | Favorite Locations | 9 | **DONE** |
+| US-3.1 | Add Course Schedule Locally |  | **DONE** |
+| US-3.2 | Add Course Schedule to Account |  | **DONE** |
+| US-3.3 | Manage Schedule |  | **PARTIALLY COMPLETED / PUSHED TO SPRINT 6** |
+| US-3.4 | Sync Calendar |  | **DONE** |
+| US-3.5 | View Directions to Next Class |  | **PARTIALLY COMPLETED / PUSHED TO SPRINT 6** |
+| US-3.6 | Favorite Locations | | **DONE** |
 
 ### Project Velocity
-64 USPs were completed and 11 USPs were pushed to the next sprint.
+ USPs were completed and  USPs were pushed to the next sprint.
 
 ### Burndown Chart
 <img width="2560" height="1303" alt="image" src="https://github.com/user-attachments/assets/be56821c-ba6b-40c8-aa15-67577673b3d4" />
