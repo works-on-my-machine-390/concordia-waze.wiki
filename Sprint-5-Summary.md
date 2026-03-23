@@ -10,7 +10,7 @@ Overall, Sprint 5 resulted in the completion of several major user stories and m
 | Story ID | Title | Planned USP | Status |
 | -------- | ----- | ----------- | ------ |
 | US-3.1 | Add Course Schedule Locally | 5 | **DONE** |
-| US-3.2 | Add Course Schedule to Account | 5 | **DONE** |
+| US-3.2 | Add Course Schedule to Account | 8 | **DONE** |
 | US-3.3 | Manage Schedule | 5 | **PARTIALLY COMPLETED / PUSHED TO SPRINT 6** |
 | US-3.4 | Sync Calendar | 8 | **DONE** |
 | US-3.5 | View Directions to Next Class | 8 | **PARTIALLY COMPLETED / PUSHED TO SPRINT 6** |
