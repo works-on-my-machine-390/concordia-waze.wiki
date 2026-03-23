@@ -29,6 +29,12 @@ We have a total of 779 unit tests in frontend and 332 in backend.
 
 <img width="990" height="88" alt="image" src="https://github.com/user-attachments/assets/b5d6011e-58cf-4b8d-89f9-6cc1422be10a" />
 
+## Sprint 5
+We have a total of 936 unit tests in frontend and 509 in backend.
+
+<img width="288" height="92" alt="image" src="https://github.com/user-attachments/assets/69f505fa-eed8-4cad-a7ff-2fc6693cca4f" />
+<br>
+<img width="910" height="69" alt="image" src="https://github.com/user-attachments/assets/530e95b4-345b-42ca-8ee0-181ba5fc2ab5" />
 
 # Test Code Coverage
 
@@ -42,6 +48,9 @@ We have a total of 779 unit tests in frontend and 332 in backend.
 <img width="2560" height="1272" alt="image" src="https://github.com/user-attachments/assets/d0cb2902-8bd0-48dd-9b80-ec3205dc4a35" />
 <img width="1222" height="334" alt="image" src="https://github.com/user-attachments/assets/7434cbf6-e2ff-46eb-95a5-8af7840b0504" />
 
+## Sprint 5 Coverage
+<img width="1914" height="846" alt="image" src="https://github.com/user-attachments/assets/850dd1f5-b0a2-4da7-a471-e02a46e7da76" />
+<img width="961" height="563" alt="image" src="https://github.com/user-attachments/assets/9a5d562a-35d3-477a-9b7e-dd4db3a5367b" />
 
 
 # Acceptance Testing
