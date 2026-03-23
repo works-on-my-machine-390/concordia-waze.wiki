@@ -30,9 +30,9 @@ We have a total of 779 unit tests in frontend and 332 in backend.
 <img width="990" height="88" alt="image" src="https://github.com/user-attachments/assets/b5d6011e-58cf-4b8d-89f9-6cc1422be10a" />
 
 ## Sprint 5
-We have a total of 936 unit tests in frontend and 509 in backend.
+We have a total of 887 unit tests in frontend and 509 in backend.
 
-<img width="288" height="92" alt="image" src="https://github.com/user-attachments/assets/69f505fa-eed8-4cad-a7ff-2fc6693cca4f" />
+<img width="290" height="92" alt="image" src="https://github.com/user-attachments/assets/e04183f3-61fa-4a49-9934-49c26fe561f7" />
 <br>
 <img width="910" height="69" alt="image" src="https://github.com/user-attachments/assets/530e95b4-345b-42ca-8ee0-181ba5fc2ab5" />
 
