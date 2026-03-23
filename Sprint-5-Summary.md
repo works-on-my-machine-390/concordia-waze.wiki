@@ -1,3 +1,10 @@
+The main goal of this sprint was to add schedule-related features and other planned features to the Concordia Waze app. The group worked on user stories related to course schedule creation and persistence, schedule management, calendar synchronization, next-class support, and favorite locations. Usability testing was also addressed during the sprint.
+
+The team was able to finish **US 3.1, US 3.2, US 3.4, and US 3.6** during this sprint. These user stories covered local schedule creation, account-based schedule persistence, Google Calendar synchronization, and favorite locations. Significant progress was also made on the remaining planned stories. Most of **US 3.3** was completed, with only one remaining task related to editing and deleting class entries in the user interface. **US 3.5** was only partially completed, as the remaining work related to fetching the next class, triggering directions, and supporting transport mode selection could not be finalized during this iteration. Several tasks were dependent on the completion of other issues, and some unexpected technical issues and bugs from previous work also had to be resolved before newer tasks could move forward, which slowed overall progress.
+
+Overall, sprint 5 resulted in the completion of several major user stories and made significant progress toward the remaining planned work. While not everything was fully completed during this sprint, the work that was done helped get the project ready for the final sprint, which will focus on the last bits of implementation work, usability testing, and making final refinements before closing the project.
+
+
 # Sprint 5 Retrospective
 
 The following practices and improvement suggestions are generated from the team members in our [GitHub Discussions](https://github.com/works-on-my-machine-390/concordia-waze/discussions/301).
