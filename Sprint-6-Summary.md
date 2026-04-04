@@ -22,6 +22,8 @@ Sprint 6 and the whole project demonstrated the value of maintaining frequent te
 
 **What we should start doing**
 
+If a task is on a larger scope, where other teams will build upon the task then you make decisions collectively and not as one person. As one member pointed out, some tasks have downstream consequences that affect the whole team. A collaborative decision would allow better analysis before definite decisions. This would prevent frustration and wasted effort from different team members. Additionally, early dependency-mapping sessions would help the whole team understand how their work affects the rest of the project, reduce last-minute work and pressure, and improve communication between the team members.
+
 **What we should stop doing**
 
 **What we should do more of**
