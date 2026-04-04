@@ -20,7 +20,7 @@ Overall, Sprint 5 resulted in the completion of several major user stories and m
 31 USPs were completed and 13 USPs were pushed to the next sprint.
 
 ### Burndown Chart
-<img width="2560" height="1303" alt="image" src="https://github.com/user-attachments/assets/be56821c-ba6b-40c8-aa15-67577673b3d4" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/be56821c-ba6b-40c8-aa15-67577673b3d4" />
 
 # Sprint 5 Retrospective
 
