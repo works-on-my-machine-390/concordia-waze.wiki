@@ -26,6 +26,8 @@ If a task is on a larger scope, where other teams will build upon the task then 
 
 **What we should stop doing**
 
+We should stop assigning large frontend or backend workloads to a single sub-group without reassessing the distribution as the project evolves. The frontend load was way heavier than the backend load in earlier sprints created unnecessary bottlenecks and stress on only a couple of team members that could have been avoided sooner by a better analysis of tasks and workload. We should also stop making decisions on major tasks unilaterally. 
+
 **What we should do more of**
 
 **What we should do less of**
