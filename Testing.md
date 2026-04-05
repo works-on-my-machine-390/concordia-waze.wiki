@@ -36,6 +36,13 @@ We have a total of 887 unit tests in frontend and 509 in backend.
 <br>
 <img width="910" height="69" alt="image" src="https://github.com/user-attachments/assets/530e95b4-345b-42ca-8ee0-181ba5fc2ab5" />
 
+## Sprint 6
+We have a total of 1009 unit tests in frontend and 542 in backend.
+
+<img width="416" height="143" alt="image" src="https://github.com/user-attachments/assets/29dd7a37-a940-4737-ad8f-147aa880d5a6" />
+
+<img width="982" height="91" alt="image" src="https://github.com/user-attachments/assets/33a164e0-25fd-4072-8b76-9d0c928d7e3d" />
+
 # Test Code Coverage
 
 > try right click + opening images in new tab if GitHub wiki shows them as compressed)
@@ -52,6 +59,9 @@ We have a total of 887 unit tests in frontend and 509 in backend.
 <img width="1914" height="846" alt="image" src="https://github.com/user-attachments/assets/850dd1f5-b0a2-4da7-a471-e02a46e7da76" />
 <img width="961" height="563" alt="image" src="https://github.com/user-attachments/assets/9a5d562a-35d3-477a-9b7e-dd4db3a5367b" />
 
+## Sprint 6 Coverage
+<img width="2560" height="1272" alt="image" src="https://github.com/user-attachments/assets/308d560d-b677-4d7a-be3b-684f4c92338c" />
+<img width="1222" height="355" alt="image" src="https://github.com/user-attachments/assets/87f91fe3-20d3-457b-b8b6-88777f487cc2" />
 
 # Acceptance Testing
 Acceptance testing ensures that each implemented feature meets the defined acceptance criteria and satisfies the Product Owner. We create an issue of type acceptance test for each user story. The description includes a link to the user story issue as well as the acceptance criteria. We created a [template](https://github.com/works-on-my-machine-390/concordia-waze/blob/main/.github/ISSUE_TEMPLATE/acceptance-test.md) to simplify its creation. 
