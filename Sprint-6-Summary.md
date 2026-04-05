@@ -30,4 +30,9 @@ We should stop assigning large frontend or backend workloads to a single sub-gro
 
 **What we should do more of**
 
+The team should do more rigorous PR reviewing from the start of a project. As one team member noted, stricter PR reviews in Sprint 5 directly improved code quality and made Sprint 6 enhancements much smoother to work on. More cross-functional involvement such as backend members contributing to frontend tasks should also be practiced earlier, as it was shown to reduce workload imbalance in sprints 5 and 6.
+
+
 **What we should do less of**
+We should do less siloed, individual scoping of complex tasks. When only one person makes architectural or design decisions on a task with wide impact, it risks misalignment and rework. The team should also do less late redistribution of workload. If an imbalance is identified, it should be corrected as soon as possible in order to not impact future sprints negatively.
+
