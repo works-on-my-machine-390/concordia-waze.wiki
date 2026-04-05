@@ -163,22 +163,16 @@ Writing an E2E test for User Story 1.4 was not possible, since the user’s curr
 
 ## Metrics
 
-The following usability metrics will be collected using Firebase Analytics and LogRocket:
+The following usability metrics will be collected using LogRocket:
 
-1. **User Interaction Events**
-> Definition: Firebase Analytics tracks custom events triggered by user interactions (task_completed, screen_view, shuttle_schedule_viewed, accessibility_toggled, indoor_navigation_started). <br>Purpose: Allows quantification of user engagement and identification of interaction patterns with key app features.
-
-2. **Session Duration & User Flow**
-> Definition: Firebase Analytics and LogRocket track session length and the sequence of screens/features users visit. <br>Purpose: Reveals how users navigate the app, identifies drop-off points, and shows the typical user journey through the application.
+1. **Session Duration & User Flow**
+> Definition: LogRocket tracks session length and the sequence of screens/features users visit. <br> Purpose: Reveals how users navigate the app, identifies drop-off points, and shows the typical user journey through the application.
 
 3. **Task Completion Rate**
-> Definition: Custom Firebase events can determine whether users successfully complete intended task sequences. <br>Purpose: Measures overall usability and identifies if critical features are discoverable and functional.
+> Definition: Screen recordings provided by LogRocket allow us to determine whether users successfully complete intended task sequences. <br> Purpose: Measures overall usability and identifies if critical features are discoverable and functional.
 
 4. **Task Completion Time**
 > Definition: Session recordings from LogRocket allow calculation of the time required for users to complete tasks. <br>Purpose: Identifies tasks that require excessive time due to interface complexity or unclear UX patterns.
-
-5. **Error Tracking & Crashes**
-> Definition: LogRocket and Firebase capture application errors, crashes, and console warnings during user sessions. <br>Purpose: Helps identify technical issues that negatively impact usability and user experience.
 
 ## Tools
 
@@ -188,15 +182,15 @@ The following usability metrics will be collected using Firebase Analytics and L
 | **Live Moderated Testing (Live/Zoom + FigJam)** | • Rich qualitative insights <br> • Ability to ask follow-up questions <br> • Observe hesitation, confusion, and behavior <br> • Flexible task flow <br> • No platform limitations <br> • Stronger depth for academic analysis | • Time-intensive (scheduling + analysis) <br> • Smaller sample size <br> • Requires careful moderation to avoid bias <br> • Manual note-taking and synthesis required |
 | **Maze** | • Fast, unmoderated remote testing at scale <br> • Seamless integration with Figma <br> • Auto-generated reports with heatmaps, success rates, and misclick tracking <br> • Mixed methods approach (quantitative tasks + qualitative surveys) <br> • No-code setup, easy to use for non-technical stakeholders | • Limited moderated testing capabilities <br> • Complex user flows and branching logic harder to implement <br> • Requires mockups to be clickable, which ours are not <br> • Browser-dependent, potential tech issues with participants <br> • Better for prototype/design validation than production apps |
 | **Microsoft Clarity** | • Completely free with unlimited sessions and heatmaps <br> • Session recording provides detailed playback of user interactions <br> • Easy setup with simple JavaScript snippet <br> • Real-time heatmaps and insights dashboard <br> • No traffic limits or sampling | • Limited advanced analytics and custom event tracking <br> • Limited survey and feedback collection features <br> • Not purpose-built for mobile app analytics |
-| **Deployed Mobile Application (Expo + Expo Go + Firebase Analytics + LogRocket)** | • Participants interact with fully functional mobile app in real environment <br> • Supports asynchronous remote testing at scale <br> • Comprehensive interaction metrics via Firebase Analytics <br> • Real-time error and session tracking via LogRocket <br> • Captures authentic user behavior and environmental conditions <br> • Free deployment and hosting options <br> • Better represents real-world usage patterns | • Requires participants to install the APK file (additional friction) <br> • Significant implementation effort to instrument analytics and event logging <br> • Harder to control testing environment and conditions <br> • Requires ongoing app maintenance and monitoring <br> • Less structured feedback mechanism compared to moderated testing <br> • Depends on participant willingness to engage independently |
+| **Deployed Mobile Application (Expo + Expo Go + LogRocket + Survey)** | • Participants interact with fully functional mobile app in real environment <br> • Supports asynchronous remote testing at scale <br> • Comprehensive interaction metrics via LogRocket <br> • Session tracking via LogRocket <br> • Captures authentic user behavior and environmental conditions <br> • Free deployment and hosting options <br> • Better represents real-world usage patterns | • Requires participants to install the APK file (additional friction) <br> • Significant implementation effort to instrument analytics and event logging <br> • Harder to control testing environment and conditions <br> • Requires ongoing app maintenance and monitoring <br> • Depends on participant willingness to engage independently |
 
-The team selected **Deployed Mobile Application with Firebase Analytics and LogRocket** as the primary usability testing approach. This decision was made to address the professor's feedback that the initial Lyssna-based test did not meet project requirements.
+The team selected **Deployed Mobile Application with LogRocket** as the primary usability testing approach. This decision was made to address the professor's feedback that the initial Lyssna-based test did not meet project requirements.
 
 This approach offers several key advantages:
 
 1. **Authentic Interaction Testing:** Rather than evaluating usability on static prototypes or wireframes, the deployed app allows us to test actual system behavior and real user interactions with a fully functional mobile application.
 
-2. **Comprehensive Metrics:** Firebase Analytics and LogRocket provide rich, quantitative data on user flows, interaction patterns, errors, and performance—data that is difficult to obtain through traditional moderated or survey-based testing methods.
+2. **Comprehensive Metrics:** LogRocket provides rich, quantitative data on user flows, interaction patterns, errors, and performance—data that is difficult to obtain through traditional moderated or survey-based testing methods.
 
 3. **Independent Participation:** Asynchronous testing allows participants to complete the usability test on their own schedule and devices, reducing scheduling friction while capturing behavior in more naturalistic conditions.
 
@@ -237,13 +231,84 @@ The selected test participants closely match the primary target users (students 
 
 Although the majority of test participants are students, their behaviors and needs align with those of staff and visitors in terms of route planning, time management, and navigation clarity. Therefore, the usability findings are considered representative and relevant to the broader intended user population.
 
-## Pilot Test
+## Initial Approach
+
+### Pilot Test
 
 During Sprint 4, a [pilot test](https://app.lyssna.com/do/lvzjckxkscg3/juxwlm) of the usability study was conducted with members of the project team to identify any confusing elements or missing components in the test design. In addition, a small number of potential users were asked to complete the test and provide feedback on its clarity and usability. We received [6 responses](https://app.lyssna.com/tests/lvzjckxkscg3/results/e0k23kyykbyp) on the test. Based on the verbal feedback received from both the team and the recruited participants, several modifications were made to improve the quality of the test. The images used in the tasks were resized to ensure proper display and compatibility with mobile devices. The order of the questions was also adjusted to create a more coherent and logical flow throughout the test. Finally, additional questions were introduced to capture insights that were identified as relevant during the pilot phase.
 
-## Test Results (Sprint 5)
+### Lyssna Results
 
-## Analysis and actions (Sprint 6)
+The direct results to the Lyssna test can be found at this [link](https://app.lyssna.com/tests/ktcf1yij7npd/results/vzunznuggvxk). We got a total of 15 responses. While this approach was not favored, the heatmaps obtained are still valuable. They show where the users have the instinct to click given a scenario or a task to complete. Below are the pertinent heatmaps and what they indicate.
+
+| Task | Heatmap | What it shows |
+|------|--------|---------------|
+| Find room H-110 at SGW campus | <img width="300" height="450" alt="home_page jpg" src="https://github.com/user-attachments/assets/57f0d307-9cc9-4ed5-8b7e-8bceb9f003d0" /> | The goal of this task was to see if users would be more likely to press on the building itself (green square) to find a room indoors. From this heatmap, we see that users have the instinct to press on the search bar. Only 7% of the users pressed on the building to proceed to the indoor map. |
+| Checking the shuttle schedule | <img width="300" height="450" alt="loyola jpg (1)" src="https://github.com/user-attachments/assets/a711b47a-dd0c-40ad-97bc-2573dc1dce39" /> | The goal of this task was to see if users would know where to look for the shuttle schedule as there is no direct button. From this click map, it is shown that 80% of the users knew where to click. |
+| Enabling accessibility mode for navigation | <img width="300" height="450" alt="home_page jpg (1)" src="https://github.com/user-attachments/assets/1255b7d3-0af3-4a98-a7c3-d6ab5bc9bb02" /> | The goal was to see if it would be known where to click to enable accessibility mode for navigation. 20% of the testers pressed on the sidebar menu, but the other 80% pressed the right button. It also took an average of 14s for users to complete this task. While there was some confusion, the majority were still able to complete this task. |
+
+## Final Approach
+
+The final approach used was deploying the app, tracking data with LogRocket and getting some feedback on a Google Forms survey. The users were sent a link to a [Google Doc](https://docs.google.com/document/d/1As53QNHKiTR6_C616Ax4Cu8L-p2ekQR4PM7HVR8hsyc/edit?usp=sharing) that contained the instructions on how to download the app, the link to the APK file, instructions on what they needed. 
+
+### User Sessions
+
+Only a recording of each task being completed were saved onto our [Drive](https://drive.google.com/drive/folders/1wL21k2Vgem6kR_bFqyYU8fAC9p1xZ9Gm?usp=drive_link), due to storage restrictions. The rest of the user sessions are saved on LogRocket. As for the raw data, it was gathered, documented, and aggregated into a [sheet](https://docs.google.com/spreadsheets/d/1tSjpvj64VgZiSvopO_ObUpNg4mkf-ogW9rxKvWvODCg/edit?usp=sharing). 
+
+### Task Completion Time
+
+| Task | Average Time (seconds) |
+|------|------------------------|
+| Enable accessibility mode | 6.13 |
+| Check Concordia shuttle schedule | 9.05 |
+| Search for a room and start navigation to it | 33.40 |
+| EXTRA - Log in | 10.50 |
+| EXTRA - Sign up | 46.50 |
+| EXTRA - Manually add a class | 88.00 |
+| EXTRA - Add a favorite location | 5.14 |
+
+Most tasks were completed in a reasonable amount of time. Among the three main tasks, enabling accessibility mode (6.13 sec.) and checking the shuttle schedule (9.05 sec.) were completed quickly. Searching for a room and starting navigation took the longest at 33.40 seconds, which is expected given that it requires multiple steps. Some users initially attempted to type the room number directly in the outdoor search bar (without first clicking on the “Looking for a room?” button), which added to their time. However, this is a one time learning curve; once users understand the flow, the completion time drops significantly. For example, one user attempted navigation to a room four times and his times went from 30 seconds down to 15, then 12 and finally 10 seconds, showing that the navigation flow becomes intuitive with use.
+
+As for the extra tasks, simpler single-step tasks such as adding a favorite location (5.14 sec.) were fast to complete. Sign up (46.50 sec.) and log in (10.50 sec.) took longer, though it is worth noting that authentication is optional; users can skip both and use the app as a guest (with the downside of their data not being persisted across devices). Manually adding a class (88 sec.) took considerably longer due to the amount of steps and input required. If users find this option too time-consuming, they always have the option to sync their Google calendar instead. 
+
+Overall, the completion times are proportionate to the complexity of each task, showing that the app flow is intuitive. 
+
+### Task Completion Rate
+
+Task completion rate was calculated for the three main tasks only, as those were the ones that users were required to complete. Extra tasks were optional, and since not all users attempted them, calculating a completion rate for them is not feasible. The completion rate was calculated by taking the total number of users that completed the task divided by the total number of users that completed the test. The resultant value was multiplied by 100% to obtain the percentage. 
+
+| Task | Completion rate |
+|------|-----------------|
+| Enable accessibility mode | 100% |
+| Check Concordia shuttle schedule | 100% |
+| Search for a room and start navigation to it | 80% |
+
+Both enabling accessibility mode and checking the Concordia shuttle schedule have a perfect completion rate of 100%. Searching for a room and starting navigation to it had a lower completion rate of 80%. The users who did not complete it were unable to locate the room because they searched for it directly in the outdoor map search bar rather than clicking the “Looking for a room?” button, which would have directed them to the indoor search page. This is consistent with the average task completion time results and again points to a one time discoverability issue. Once users are aware of the button, the flow becomes straightforward. The specific users who were not able to complete that task addressed the issue in their response in the survey. Otherwise, the other tasks were fully completed. This indicates that the app is intuitive and functional for users.
+
+### Survey Responses
+
+[Link to the survey](https://forms.gle/GeJwr26deSZU15Hg9)
+
+[Link to the survey results](https://docs.google.com/spreadsheets/d/1JhF27YzDxTvvEqTYPz0ULYxCOhUFnh5j3bLKMaJ6pZ4/edit?usp=sharing)
+
+The survey contained questions that obtained user feedback. Based on the user feedback, we were able to implement fixes and/or enhancement features. From the results below, we can see that the users thought the app was intuitive and the test instructions were clear. 
+<img width="1200" height="500" alt="intuitive" src="https://github.com/user-attachments/assets/3d0371b7-45c1-4bd9-87ce-de58bc99d507" />
+<img width="1200" height="500" alt="clear" src="https://github.com/user-attachments/assets/721be3b7-51b8-47eb-bbe2-f7ee5748d792" />
+
+The table below summarizes the actions taken during Sprint 6 based on the results obtained in the survey.
+
+| User feedback | Screenshot (before resolution) | Resolved (with reason if unresolved) | Resolution Github issue | Screenshot (after resolution) |
+|---------------|-------------------------------|--------------------------------------|--------------------------|-------------------------------|
+| The accessibility mode is hard to discover |  | No. Due to time constraints, this was not prioritized. Most users who flagged it said they didn’t know where to look for it simply because they don’t need it. Users who rely on accessibility features are usually familiar with where to find them and wouldn’t have as much difficulty finding it. |  |  |
+| There is no hamburger menu in the Directory page (inconsistent with all other pages that have it) | <img width="640" height="1092" alt="BUILDING WITHOUT" src="https://github.com/user-attachments/assets/87c567cc-dc75-4d30-ab93-4a2f55b7bc72" /> | Yes | [Issue #351](https://github.com/works-on-my-machine-390/concordia-waze/issues/351) | <img width="586" height="1138" alt="BUILDING WITH" src="https://github.com/user-attachments/assets/fd417f3b-aa01-465c-ae4b-bd59576764fe" /> |
+| More buildings should have indoor maps |  | No. Not implemented due to time constraints. Mapping the five buildings we currently have was already time and effort intensive (with floor plans provided). Expanding to more buildings (with no floor plans provided) would not be feasible in the time remaining. |  |  |
+| Building exits should be shown in the indoor maps | <img width="570" height="1114" alt="WITHOUT EXIT" src="https://github.com/user-attachments/assets/18407fcb-6d2c-41fb-bf44-1d06497cb5fe" /> | Yes | [Issue #333](https://github.com/works-on-my-machine-390/concordia-waze/issues/333) | Added the exit marker on the map <br> ![WITH EXIT](https://github.com/user-attachments/assets/2ce96170-189d-4fc7-bf11-4a32ad79f878); Added an exit POI filter <br> <img width="778" height="1572" alt="EXIT POI" src="https://github.com/user-attachments/assets/0de23194-1ca8-4d0a-8d3a-a98cee1fba13" /> |
+| The current step and current location should be shown during navigation | Original behavior demonstrated in video in PR [#319](https://github.com/works-on-my-machine-390/concordia-waze/pull/319) | Yes | [Issue #332](https://github.com/works-on-my-machine-390/concordia-waze/issues/332) | Demonstrated through videos in PRs [#366](https://github.com/works-on-my-machine-390/concordia-waze/pull/366) and [#363](https://github.com/works-on-my-machine-390/concordia-waze/pull/363) |
+| Having a wheel for the time in adding a class instead of entering the class time with the colon | <img width="570" height="1114" alt="OLD COURSE" src="https://github.com/user-attachments/assets/c8798f1e-c06a-4040-8585-a5db80074545" /> | Yes | [Issue #350](https://github.com/works-on-my-machine-390/concordia-waze/issues/350) | <img width="879" height="1600" alt="NEW COURSE" src="https://github.com/user-attachments/assets/4a13e723-f534-44ca-ab34-08967900043c" /> |
+| Next shuttle bug |  | No. We were not able to reproduce the reported behavior on our end, and no other users encountered the same issue. The shuttle timing and routing worked as expected in all our tests. |  |  |
+| The directions header is missing transit details such as the bus to take | <img width="570" height="1194" alt="OLD BUS" src="https://github.com/user-attachments/assets/12c89c05-5263-4acd-886f-ac81e2bccebd" /> | Yes | [Issue #331](https://github.com/works-on-my-machine-390/concordia-waze/issues/331) | <img width="588" height="1114" alt="NEW BUS" src="https://github.com/user-attachments/assets/b0e20bce-3775-4a07-b6bb-57491c3f1197" /> |
+| The search bar should be more intuitive/user-friendly and allow users to quickly find a building or classroom using simple keywords |  | No. The proposed solution was to combine indoor and outdoor search so users could directly enter a room number. However, due to time constraints and implementation complexity, this was not completed. |  |  |
+| The indoor maps bugs when zooming in |  | No. We were not able to reproduce the reported behavior on our end. |  |  |
 
 # Regression Testing
 Regression testing ensures that existing functionality continues to work correctly after code changes, such as new features, bug fixes, or refactoring. It involves retesting previously implemented features to confirm that recent updates have not introduced new issues or broken existing behavior.
