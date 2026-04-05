@@ -292,7 +292,9 @@ Both enabling accessibility mode and checking the Concordia shuttle schedule hav
 [Link to the survey results](https://docs.google.com/spreadsheets/d/1JhF27YzDxTvvEqTYPz0ULYxCOhUFnh5j3bLKMaJ6pZ4/edit?usp=sharing)
 
 The survey contained questions that obtained user feedback. Based on the user feedback, we were able to implement fixes and/or enhancement features. From the results below, we can see that the users thought the app was intuitive and the test instructions were clear. 
+
 <img width="600" height="400" alt="intuitive" src="https://github.com/user-attachments/assets/3d0371b7-45c1-4bd9-87ce-de58bc99d507" />
+
 <img width="600" height="400" alt="clear" src="https://github.com/user-attachments/assets/721be3b7-51b8-47eb-bbe2-f7ee5748d792" />
 
 The table below summarizes the actions taken during Sprint 6 based on the results obtained in the survey.
