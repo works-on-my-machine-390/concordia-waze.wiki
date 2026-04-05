@@ -27,7 +27,14 @@ All [bug reports](https://github.com/works-on-my-machine-390/concordia-waze/issu
 11. [BUG: MB floormaps](https://github.com/works-on-my-machine-390/concordia-waze/issues/247)
 
 ## Sprint 5
-All [bug reports](https://github.com/works-on-my-machine-390/concordia-waze/issues?q=label%3Abug%20is%3Aclosed%20milestone%3A%22sprint-5%22) are closed.
+All [bug reports](https://github.com/works-on-my-machine-390/concordia-waze/issues?q=is%3Aissue%20state%3Aclosed%20type%3ABug%20milestone%3Asprint-5) are closed.
 1. [BUG: Indoor Multi-Floor Routing Uses Incorrect Stair/Elevator Pairing](https://github.com/works-on-my-machine-390/concordia-waze/issues/316)
 
 ## Sprint 6
+All [bug reports](https://github.com/works-on-my-machine-390/concordia-waze/issues?q=is%3Aissue%20state%3Aclosed%20type%3ABug%20milestone%3Asprint-6) are closed.
+1. [BUG: Next class banner doesn't change when switching from logged in to guest user (and vice versa)](https://github.com/works-on-my-machine-390/concordia-waze/issues/340)
+2. [BUG: Next class banner stale data](https://github.com/works-on-my-machine-390/concordia-waze/issues/339)
+3. [BUG: Improve step-by-step header text for transit navigation](https://github.com/works-on-my-machine-390/concordia-waze/issues/331)
+4. [BUG: Add missing exits/entrances for buildings mapped](https://github.com/works-on-my-machine-390/concordia-waze/issues/321)
+5. [BUG: Hingson Hall Display Issue](https://github.com/works-on-my-machine-390/concordia-waze/issues/234)
+6. [BUG: Registration fields covered by phone keyboard](https://github.com/works-on-my-machine-390/concordia-waze/issues/135)
