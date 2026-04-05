@@ -8,7 +8,7 @@
 
 ### Burndown Chart
 
-<img width="2560" height="1303" alt="image" src="https://github.com/user-attachments/assets/4dcda4e5-2a1d-4373-a55d-5678b1126dd4" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4dcda4e5-2a1d-4373-a55d-5678b1126dd4" />
 
 # Sprint 6 Retrospective
 
