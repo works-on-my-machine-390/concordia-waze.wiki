@@ -25,3 +25,9 @@ All [bug reports](https://github.com/works-on-my-machine-390/concordia-waze/issu
 9. [BUG: Shuttle as transit mode for directions endpoint does not return a top-level duration](https://github.com/works-on-my-machine-390/concordia-waze/issues/240)
 10. [BUG: Shuttle mode missing/incorrect ideal departure time](https://github.com/works-on-my-machine-390/concordia-waze/issues/242)
 11. [BUG: MB floormaps](https://github.com/works-on-my-machine-390/concordia-waze/issues/247)
+
+## Sprint 5
+All [bug reports](https://github.com/works-on-my-machine-390/concordia-waze/issues?q=label%3Abug%20is%3Aclosed%20milestone%3A%22sprint-5%22) are closed.
+1. [BUG: Indoor Multi-Floor Routing Uses Incorrect Stair/Elevator Pairing](https://github.com/works-on-my-machine-390/concordia-waze/issues/316)
+
+## Sprint 6
