@@ -26,7 +26,7 @@ If a task is on a larger scope, where other teams will build upon the task then 
 
 **What we should stop doing**
 
-We should stop assigning large frontend or backend workloads to a single sub-group without reassessing the distribution as the project evolves. The frontend load was way heavier than the backend load in earlier sprints created unnecessary bottlenecks and stress on only a couple of team members that could have been avoided sooner by a better analysis of tasks and workload. We should also stop making decisions on major tasks unilaterally. When choosing the tech stack for the implementation, we should stop going with languages and frameworks that all team members know well already, in order to be able to keep pace with sprint-based delivery. We should of chosen Java instead of Go to increase work velocity because all team members know Java. Choosing a familiar stack from the outset would allow the team to focus on building features rather than simultaneously learning new tools under time pressure.
+We should stop assigning large frontend or backend workloads to a single sub-group without reassessing the distribution as the project evolves. The frontend load was way heavier than the backend load in earlier sprints created unnecessary bottlenecks and stress on only a couple of team members that could have been avoided sooner by a better analysis of tasks and workload. We should also stop making decisions on major tasks unilaterally. When choosing the tech stack for the implementation, we should stop going with languages and frameworks that team members don't know well already, in order to be able to keep a good pace with sprint-based delivery. We should of chosen Java instead of Go to increase work velocity because all team members know Java. Choosing a familiar stack from the outset would allow the team to focus on building features rather than simultaneously learning new tools under time pressure.
 
 **What we should do more of**
 
@@ -34,5 +34,5 @@ The team should do more rigorous PR reviewing from the start of a project. As on
 
 
 **What we should do less of**
-We should do less siloed, individual scoping of complex tasks. When only one person makes architectural or design decisions on a task with wide impact, it risks misalignment and rework. The team should also do less late redistribution of workload. If an imbalance is identified, it should be corrected as soon as possible in order to not impact future sprints negatively.
+We should do less siloed, individual scoping of complex tasks. When only one person makes architectural or design decisions on a task with wide impact, it risks misalignment and rework in the case of low quality code. The team should also do less late redistribution of workload. If an imbalance is identified, it should be corrected as soon as possible in order to not impact future sprints negatively.
 
