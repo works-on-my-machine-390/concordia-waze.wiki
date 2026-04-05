@@ -26,7 +26,7 @@ If a task is on a larger scope, where other teams will build upon the task then 
 
 **What we should stop doing**
 
-We should stop assigning large frontend or backend workloads to a single sub-group without reassessing the distribution as the project evolves. The frontend load was way heavier than the backend load in earlier sprints created unnecessary bottlenecks and stress on only a couple of team members that could have been avoided sooner by a better analysis of tasks and workload. We should also stop making decisions on major tasks unilaterally. 
+We should stop assigning large frontend or backend workloads to a single sub-group without reassessing the distribution as the project evolves. The frontend load was way heavier than the backend load in earlier sprints created unnecessary bottlenecks and stress on only a couple of team members that could have been avoided sooner by a better analysis of tasks and workload. We should also stop making decisions on major tasks unilaterally. When choosing the tech stack for the implementation, we should stop going with languages and frameworks that all team members know well already, in order to be able to keep pace with sprint-based delivery. We should of chosen Java instead of Go to increase work velocity because all team members know Java. Choosing a familiar stack from the outset would allow the team to focus on building features rather than simultaneously learning new tools under time pressure.
 
 **What we should do more of**
 
