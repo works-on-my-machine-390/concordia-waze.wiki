@@ -243,9 +243,9 @@ The direct results to the Lyssna test can be found at this [link](https://app.ly
 
 | Task | Heatmap | What it shows |
 |------|--------|---------------|
-| Find room H-110 at SGW campus | <img width="300" height="370" alt="home_page jpg" src="https://github.com/user-attachments/assets/57f0d307-9cc9-4ed5-8b7e-8bceb9f003d0" /> | The goal of this task was to see if users would be more likely to press on the building itself (green square) to find a room indoors. From this heatmap, we see that users have the instinct to press on the search bar. Only 7% of the users pressed on the building to proceed to the indoor map. |
-| Checking the shuttle schedule | <img width="300" height="370" alt="loyola jpg (1)" src="https://github.com/user-attachments/assets/a711b47a-dd0c-40ad-97bc-2573dc1dce39" /> | The goal of this task was to see if users would know where to look for the shuttle schedule as there is no direct button. From this click map, it is shown that 80% of the users knew where to click. |
-| Enabling accessibility mode for navigation | <img width="300" height="370" alt="home_page jpg (1)" src="https://github.com/user-attachments/assets/1255b7d3-0af3-4a98-a7c3-d6ab5bc9bb02" /> | The goal was to see if it would be known where to click to enable accessibility mode for navigation. 20% of the testers pressed on the sidebar menu, but the other 80% pressed the right button. It also took an average of 14s for users to complete this task. While there was some confusion, the majority were still able to complete this task. |
+| Find room H-110 at SGW campus | <img width="400" height="370" alt="home_page jpg" src="https://github.com/user-attachments/assets/57f0d307-9cc9-4ed5-8b7e-8bceb9f003d0" /> | The goal of this task was to see if users would be more likely to press on the building itself (green square) to find a room indoors. From this heatmap, we see that users have the instinct to press on the search bar. Only 7% of the users pressed on the building to proceed to the indoor map. |
+| Checking the shuttle schedule | <img width="400" height="370" alt="loyola jpg (1)" src="https://github.com/user-attachments/assets/a711b47a-dd0c-40ad-97bc-2573dc1dce39" /> | The goal of this task was to see if users would know where to look for the shuttle schedule as there is no direct button. From this click map, it is shown that 80% of the users knew where to click. |
+| Enabling accessibility mode for navigation | <img width="400" height="370" alt="home_page jpg (1)" src="https://github.com/user-attachments/assets/1255b7d3-0af3-4a98-a7c3-d6ab5bc9bb02" /> | The goal was to see if it would be known where to click to enable accessibility mode for navigation. 20% of the testers pressed on the sidebar menu, but the other 80% pressed the right button. It also took an average of 14s for users to complete this task. While there was some confusion, the majority were still able to complete this task. |
 
 ## Final Approach
 
@@ -292,8 +292,8 @@ Both enabling accessibility mode and checking the Concordia shuttle schedule hav
 [Link to the survey results](https://docs.google.com/spreadsheets/d/1JhF27YzDxTvvEqTYPz0ULYxCOhUFnh5j3bLKMaJ6pZ4/edit?usp=sharing)
 
 The survey contained questions that obtained user feedback. Based on the user feedback, we were able to implement fixes and/or enhancement features. From the results below, we can see that the users thought the app was intuitive and the test instructions were clear. 
-<img width="1200" height="500" alt="intuitive" src="https://github.com/user-attachments/assets/3d0371b7-45c1-4bd9-87ce-de58bc99d507" />
-<img width="1200" height="500" alt="clear" src="https://github.com/user-attachments/assets/721be3b7-51b8-47eb-bbe2-f7ee5748d792" />
+<img width="600" height="400" alt="intuitive" src="https://github.com/user-attachments/assets/3d0371b7-45c1-4bd9-87ce-de58bc99d507" />
+<img width="600" height="400" alt="clear" src="https://github.com/user-attachments/assets/721be3b7-51b8-47eb-bbe2-f7ee5748d792" />
 
 The table below summarizes the actions taken during Sprint 6 based on the results obtained in the survey.
 
