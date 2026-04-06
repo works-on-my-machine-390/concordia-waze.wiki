@@ -7,10 +7,10 @@ Overall, Sprint 6 served as a stabilization and refinement sprint that tied toge
 
 ### User Story Tracking Table
 
-No user stories were planned or committed for Sprint 6, as the sprint focused exclusively on bug fixes, small improvements, usability testing feedback, and release preparation. Consequently, no user stories were implemented during this sprint, and a user story tracking table is not applicable.
+_No user stories were planned or committed for Sprint 6, as the sprint focused exclusively on bug fixes, small improvements, usability testing feedback, and release preparation. Consequently, no user stories were implemented during this sprint, and a user story tracking table is not applicable._
 
 ### Project Velocity
-Not applicable.
+_Not applicable._
 
 ### Burndown Chart
 
