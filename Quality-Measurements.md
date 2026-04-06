@@ -36,3 +36,16 @@
 | Technical Debt         | 0 |
 | Accepted Issues        | 2 |
 <img width="1178" height="706" alt="image" src="https://github.com/user-attachments/assets/175c7c96-11af-4436-ad85-a3a4846ff744" />
+
+## Sprint 6
+
+| Metrics                | Value     |
+|------------------------|----------|
+| Size                   | 21,604   |
+| Duplication            | 0.0%     |
+| Cyclomatic Complexity  | 3,312    |
+| Security Rating        | A        |
+| Maintainability        | 0 Code Smells |
+| Technical Debt         | 0 |
+| Accepted Issues        | 0 |
+<img width="1119" height="663" alt="image" src="https://github.com/user-attachments/assets/529699a6-5179-4ad8-b718-b32caa5e689c" />
