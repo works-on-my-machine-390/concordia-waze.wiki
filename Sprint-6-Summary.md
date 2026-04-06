@@ -1,3 +1,9 @@
+This sprint was the final iteration of the Concordia Waze project, with the primary goal of bringing the application to a polished, release-ready state. Rather than introducing large new features, the team focused on completing remaining work, addressing user feedback, and ensuring the application was stable and well-documented for the final submission.
+
+A major part of the sprint involved conducting a full-scale usability test. Based on the feedback gathered, the team implemented improvements such as adding a side menu button to the directory page and fixing the insert time behavior when adding a class to the schedule. The team also completed the final pieces of the next class feature, allowing users to fetch their upcoming class and get directions to it with their preferred transport mode. Several navigation improvements were made as well, such as better outdoor step detection, clearer transit directions, a recenter button, and entrance and exit markers for buildings. A number of bugs were resolved throughout the sprint, including issues with stale data in the next class banner, the keyboard covering input fields on certain Android devices, and incorrect building display on the map. Code quality was addressed by resolving cognitive complexity violations in the indoor routing service, and documentation was updated across the project. The sprint concluded with the preparation of the Release 3 presentation.
+
+Overall, Sprint 6 served as a stabilization and refinement sprint that tied together the work of all previous iterations. The team remained responsive to feedback and maintained a focus on quality, resulting in a complete and functional application by the final deadline.
+
 
 ### User Story Tracking Table
 | Story ID | Title | Planned USP | Status |
